@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السحاب قروب | ALSAHAB GROUP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== CSS VARIABLES & RESET ===== */
+        :root {
+            --sky-blue: #87CEEB;
+            --cloud-white: #FFFFFF;
+            --primary-blue: #4A90E2;
+            --light-blue: #E3F2FD;
+            --dark-blue: #1A56DB;
+            --glass-bg: rgba(255, 255, 255, 0.25);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --text-dark: #1F2937;
+            --text-light: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 20px 60px rgba(74, 144, 226, 0.25);
+            --border-radius-xl: 30px;
+            --border-radius-lg: 22px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, #E0F7FF 0%, #B3E0FF 50%, #87CEEB 100%);
+            background-attachment: fixed;
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1.5rem;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* ===== FLOATING CLOUDS BACKGROUND ===== */
+        .clouds-container {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .cloud {
+            position: absolute;
+            background: white;
+            border-radius: 50px;
+            box-shadow: 0 20px 40px rgba(255, 255, 255, 0.6);
+            opacity: 0.9;
+        }
+
+        .cloud:before, .cloud:after {
+            content: '';
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+        }
+
+        /* Cloud 1 - Large */
+        .cloud-1 {
+            width: 200px;
+            height: 70px;
+            top: 10%;
+            right: -200px;
+            animation: cloudMove1 50s linear infinite;
+            animation-delay: 0s;
+            border-radius: 70px;
+        }
+        .cloud-1:before {
+            width: 90px;
+            height: 90px;
+            top: -40px;
+            right: 20px;
+        }
+        .cloud-1:after {
+            width: 70px;
+            height: 70px;
+            top: -30px;
+            left: 30px;
+        }
+
+        /* Cloud 2 - Medium */
+        .cloud-2 {
+            width: 160px;
+            height: 60px;
+            top: 30%;
+            right: -160px;
+            animation: cloudMove2 60s linear infinite;
+            animation-delay: 10s;
+            border-radius: 60px;
+        }
+        .cloud-2:before {
+            width: 70px;
+            height: 70px;
+            top: -30px;
+            right: 15px;
+        }
+        .cloud-2:after {
+            width: 50px;
+            height: 50px;
+            top: -20px;
+            left: 25px;
+        }
+
+        /* Cloud 3 - Small */
+        .cloud-3 {
+            width: 120px;
+            height: 50px;
+            top: 50%;
+            right: -120px;
+            animation: cloudMove3 40s linear infinite;
+            animation-delay: 20s;
+            border-radius: 50px;
+        }
+        .cloud-3:before {
+            width: 60px;
+            height: 60px;
+            top: -25px;
+            right: 10px;
+        }
+        .cloud-3:after {
+            width: 40px;
+            height: 40px;
+            top: -15px;
+            left: 20px;
+        }
+
+        /* Cloud 4 - Large Bottom */
+        .cloud-4 {
+            width: 180px;
+            height: 65px;
+            bottom: 20%;
+            right: -180px;
+            animation: cloudMove4 55s linear infinite;
+            animation-delay: 15s;
+            border-radius: 65px;
+        }
+        .cloud-4:before {
+            width: 80px;
+            height: 80px;
+            top: -35px;
+            right: 20px;
+        }
+        .cloud-4:after {
+            width: 60px;
+            height: 60px;
+            top: -25px;
+            left: 25px;
+        }
+
+        /* Cloud 5 - Medium Bottom */
+        .cloud-5 {
+            width: 140px;
+            height: 55px;
+            bottom: 10%;
+            right: -140px;
+            animation: cloudMove5 45s linear infinite;
+            animation-delay: 5s;
+            border-radius: 55px;
+        }
+        .cloud-5:before {
+            width: 65px;
+            height: 65px;
+            top: -30px;
+            right: 15px;
+        }
+        .cloud-5:after {
+            width: 45px;
+            height: 45px;
+            top: -20px;
+            left: 20px;
+        }
+
+        /* Cloud Animations */
+        @keyframes cloudMove1 {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(-120vw) translateY(20px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+
+        @keyframes cloudMove2 {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(-110vw) translateY(-15px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+
+        @keyframes cloudMove3 {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(-100vw) translateY(10px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+
+        @keyframes cloudMove4 {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(-115vw) translateY(-10px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+
+        @keyframes cloudMove5 {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(-105vw) translateY(15px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+
+        /* ===== MAIN GLASS CONTAINER ===== */
+        .hub-container {
+            width: 100%;
+            max-width: 1300px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: var(--border-radius-xl);
+            border: 2px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 
+                var(--shadow-soft),
+                0 0 100px rgba(135, 206, 235, 0.3);
+            padding: 4rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            transition: all 0.5s ease;
+        }
+
+        .hub-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(74, 144, 226, 0.05) 0%, rgba(135, 206, 235, 0.05) 100%);
+            z-index: -1;
+        }
+
+        /* ===== HEADER WITH CREATIVE TYPOGRAPHY ===== */
+        .hub-header {
+            margin-bottom: 5rem;
+            position: relative;
+        }
+
+        .logo-icon {
+            font-size: 5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 5px 15px rgba(74, 144, 226, 0.3));
+            animation: floatIcon 6s ease-in-out infinite;
+        }
+
+        @keyframes floatIcon {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg); 
+            }
+            50% { 
+                transform: translateY(-15px) rotate(5deg); 
+            }
+        }
+
+        .main-title {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        .ar-title {
+            display: block;
+            font-size: 5rem;
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(90deg, var(--dark-blue), var(--primary-blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 0.8rem;
+            text-shadow: 0 5px 15px rgba(74, 144, 226, 0.2);
+        }
+
+        .en-title {
+            display: block;
+            font-size: 3.8rem;
+            font-weight: 800;
+            color: var(--dark-blue);
+            margin-top: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .slogan {
+            font-size: 2rem;
+            color: var(--dark-blue);
+            margin-top: 2.5rem;
+            font-weight: 700;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            display: inline-block;
+            padding: 1.2rem 2.5rem;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 60px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(74, 144, 226, 0.2);
+            box-shadow: 0 15px 30px rgba(74, 144, 226, 0.15);
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .slogan::before, .slogan::after {
+            content: "☁️";
+            font-size: 1.8rem;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        .slogan::before {
+            right: 25px;
+        }
+
+        .slogan::after {
+            left: 25px;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(-50%) scale(1); }
+            50% { transform: translateY(-50%) scale(1.2); }
+        }
+
+        /* ===== CREATIVE BUTTONS GRID ===== */
+        .buttons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 3rem;
+            margin: 5rem 0;
+        }
+
+        .hub-button {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(74, 144, 226, 0.15);
+            border-radius: var(--border-radius-lg);
+            padding: 2.8rem 2rem;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: var(--shadow-soft);
+            min-height: 300px;
+            justify-content: center;
+        }
+
+        .hub-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 0.5s ease;
+        }
+
+        .hub-button::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%234A90E2' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: -1;
+        }
+
+        .hub-button:hover::before {
+            opacity: 1;
+        }
+
+        .hub-button:hover::after {
+            opacity: 0.2;
+        }
+
+        .hub-button:hover {
+            transform: translateY(-15px) scale(1.03);
+            color: var(--text-light);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .button-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.8rem;
+            color: var(--primary-blue);
+            transition: all 0.5s ease;
+            filter: drop-shadow(0 3px 8px rgba(74, 144, 226, 0.3));
+        }
+
+        .hub-button:hover .button-icon {
+            color: white;
+            transform: scale(1.15) rotate(10deg);
+        }
+
+        .button-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+            transition: all 0.5s ease;
+        }
+
+        .button-subtitle {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-blue);
+            line-height: 1.6;
+            transition: all 0.5s ease;
+            margin-top: 0.5rem;
+            padding: 0.6rem 1.2rem;
+            background: rgba(74, 144, 226, 0.1);
+            border-radius: 12px;
+            border: 1px solid rgba(74, 144, 226, 0.2);
+        }
+
+        .hub-button:hover .button-subtitle {
+            color: white;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(5px);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .button-desc {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            font-weight: 500;
+            line-height: 1.6;
+            transition: all 0.5s ease;
+            margin-top: 1.2rem;
+        }
+
+        .hub-button:hover .button-desc {
+            opacity: 0.95;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        /* ===== SIMPLIFIED FOOTER ===== */
+        .hub-footer {
+            margin-top: 6rem;
+            padding-top: 3rem;
+            border-top: 2px solid rgba(74, 144, 226, 0.15);
+            color: var(--text-dark);
+            font-size: 1.1rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .hub-footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1200px) {
+            .hub-container {
+                padding: 3.5rem 2.5rem;
+            }
+            
+            .main-title {
+                font-size: 4rem;
+            }
+            
+            .ar-title {
+                font-size: 4.5rem;
+            }
+            
+            .en-title {
+                font-size: 3.3rem;
+            }
+            
+            .slogan {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hub-container {
+                padding: 3rem 2rem;
+            }
+            
+            .main-title {
+                font-size: 3.5rem;
+            }
+            
+            .ar-title {
+                font-size: 4rem;
+            }
+            
+            .en-title {
+                font-size: 2.8rem;
+            }
+            
+            .slogan {
+                font-size: 1.6rem;
+                padding: 1rem 2rem;
+            }
+            
+            .buttons-grid {
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .buttons-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .hub-container {
+                padding: 2.5rem 1.8rem;
+            }
+            
+            .main-title {
+                font-size: 3rem;
+            }
+            
+            .ar-title {
+                font-size: 3.3rem;
+            }
+            
+            .en-title {
+                font-size: 2.4rem;
+            }
+            
+            .logo-icon {
+                font-size: 4.5rem;
+            }
+            
+            .slogan {
+                font-size: 1.5rem;
+                padding: 0.9rem 1.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1rem;
+            }
+            
+            .hub-container {
+                padding: 2rem 1.5rem;
+            }
+            
+            .main-title {
+                font-size: 2.5rem;
+            }
+            
+            .ar-title {
+                font-size: 2.8rem;
+            }
+            
+            .en-title {
+                font-size: 2rem;
+            }
+            
+            .slogan {
+                font-size: 1.3rem;
+                padding: 0.8rem 1.5rem;
+            }
+            
+            .button-title {
+                font-size: 1.8rem;
+            }
+            
+            .button-subtitle {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Clouds Background -->
+    <div class="clouds-container">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        <div class="cloud cloud-4"></div>
+        <div class="cloud cloud-5"></div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="hub-container" role="main">
+        <!-- Header with Logo and Titles -->
+        <header class="hub-header">
+            <div class="logo-icon">
+                <i class="fas fa-cloud"></i>
+            </div>
+            
+            <h1 class="main-title">
+                <span class="ar-title">السحاب قروب</span>
+                <span class="en-title">ALSAHAB GROUP</span>
+            </h1>
+            
+            <p class="slogan">
+                نحن نأخذ بيدك إلى قمم السحاب
+            </p>
+        </header>
+
+        <!-- Interactive Buttons Grid -->
+        <div class="buttons-grid">
+            <!-- Button 1: Consulting -->
+            <a href="index1.html" class="hub-button" target="_blank" aria-label="الانتقال إلى موقع الاستشارات الإدارية">
+                <div class="button-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <span class="button-title">الاستشارات الإدارية</span>
+                <span class="button-subtitle">السحاب للاستشارات الإدارية</span>
+                <span class="button-desc">حلول استشارية إدارية متخصصة لتطوير أعمالك وزيادة إنتاجيتك</span>
+            </a>
+
+            <!-- Button 2: Training -->
+            <a href="index2.html" class="hub-button" target="_blank" aria-label="الانتقال إلى موقع الحلول التدريبية">
+                <div class="button-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <span class="button-title">حلول تدريبية</span>
+                <span class="button-subtitle">مركز سحب للتدريب</span>
+                <span class="button-desc">برامج تدريبية متقدمة لتطوير المهارات ورفع الكفاءات</span>
+            </a>
+
+            <!-- Button 3: Technical Solutions -->
+            <a href="index3.html" class="hub-button" target="_blank" aria-label="الانتقال إلى موقع الحلول التقنية">
+                <div class="button-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <span class="button-title">حلول تقنية</span>
+                <span class="button-subtitle">شركة قمم السحاب للحلول التقنية</span>
+                <span class="button-desc">حلول تقنية مبتكرة وشاملة تدعم تحولك الرقمي وتطور أعمالك</span>
+            </a>
+        </div>
+
+        <!-- Simplified Footer -->
+        <footer class="hub-footer">
+            <p>© 2026 السحاب قروب | ALSAHAB GROUP. جميع الحقوق محفوظة.</p>
+            <p>واجهة التحكم الرئيسية | Central Hub Interface</p>
+        </footer>
+    </main>
+    
+    <script>
+        // Add interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.hub-button');
+            const container = document.querySelector('.hub-container');
+            
+            // Button hover effects
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-15px) scale(1.03)';
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // Add parallax effect to clouds with mouse movement
+            const clouds = document.querySelectorAll('.cloud');
+            document.addEventListener('mousemove', (e) => {
+                const mouseX = e.clientX / window.innerWidth;
+                const mouseY = e.clientY / window.innerHeight;
+                
+                // Move container slightly
+                container.style.transform = `translate(${(mouseX - 0.5) * 10}px, ${(mouseY - 0.5) * 10}px)`;
+                
+                // Move clouds opposite direction for depth effect
+                clouds.forEach((cloud, index) => {
+                    const speed = 0.3 + (index * 0.1);
+                    const x = (mouseX - 0.5) * 30 * speed;
+                    const y = (mouseY - 0.5) * 20 * speed;
+                    
+                    cloud.style.transform = `translate(${x}px, ${y}px)`;
+                });
+            });
+            
+            // Reset transformations when mouse leaves window
+            document.addEventListener('mouseleave', () => {
+                container.style.transform = 'translate(0, 0)';
+                clouds.forEach(cloud => {
+                    cloud.style.transform = 'translate(0, 0)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

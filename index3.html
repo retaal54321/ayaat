@@ -1,0 +1,5135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قمم السحاب للحلول التقنية | شريكك نحو التحول الرقمي</title>
+  <meta name="description" content="شركة متخصّصة في تقديم الحلول التقنية، الرقمنة، الاستشارات التقنية، التدريب، وتوفير الأجهزة الإلكترونية">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+
+  <style>
+    :root {
+      --primary-color: #004C73;   /* الأزرق الداكن */
+      --primary-dark: #003354;    /* أزرق أغمق للتدرج */
+      --secondary-color: #7AC143; /* الأخضر الفاتح */
+      --accent-color: #2E6E34;    /* الأخضر الغامق */
+      --text-color: #333333;      /* لون النصوص */
+      --background-color: #ffffff; /* خلفية الموقع */
+      --light-color: #f8fafc;
+      --gray-color: #64748b;
+      --success-color: #2E6E34;
+      --transition: all 0.3s ease;
+      --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --card-hover-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Tajawal', sans-serif;
+      color: var(--text-color);
+      background-color: var(--background-color);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 100px 0;
+    }
+    
+    .section-title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+      position: relative;
+      text-align: center;
+      line-height: 1.2;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 5px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      border-radius: 3px;
+    }
+    
+    .section-subtitle {
+      font-size: 1.3rem;
+      color: var(--gray-color);
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 3rem;
+      line-height: 1.8;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 14px 35px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      font-size: 1.1rem;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      box-shadow: 0 5px 15px rgba(0, 76, 115, 0.3);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(0, 76, 115, 0.4);
+    }
+    
+    .btn-outline {
+      background-color: transparent;
+      color: var(--primary-color);
+      border: 2px solid var(--primary-color);
+    }
+    
+    .btn-outline:hover {
+      background-color: var(--primary-color);
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .btn-show-more {
+      background-color: white;
+      color: var(--primary-color);
+      border: 2px solid var(--primary-color);
+      margin: 40px auto 0;
+      display: block;
+      max-width: 250px;
+      font-weight: 600;
+    }
+    
+    .btn-show-more:hover {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(0, 76, 115, 0.4); }
+      70% { box-shadow: 0 0 0 15px rgba(0, 76, 115, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(0, 76, 115, 0); }
+    }
+    
+    /* Header */
+    header {
+      background-color: white;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: 90px;
+      transition: var(--transition);
+    }
+    
+    header.scrolled {
+      height: 80px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+    
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+      height: 100%;
+    }
+    
+    .logo {
+      height: 100px;
+      transition: var(--transition);
+    }
+    
+    header.scrolled .logo {
+      height: 50px;
+    }
+    
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    
+    .nav-link {
+      padding: 15px 20px;
+      font-weight: 600;
+      color: var(--text-color);
+      transition: var(--transition);
+      border-radius: 8px;
+      position: relative;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    
+    .nav-link::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 20px;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      transition: var(--transition);
+      border-radius: 3px;
+    }
+    
+    .nav-link:hover {
+      color: var(--primary-color);
+      background-color: rgba(0, 76, 115, 0.05);
+    }
+    
+    .nav-link:hover::before {
+      width: calc(100% - 40px);
+    }
+    
+    .nav-link.active {
+      color: var(--primary-color);
+      background-color: rgba(0, 76, 115, 0.1);
+    }
+    
+    .nav-link.active::before {
+      width: calc(100% - 40px);
+    }
+    
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.8rem;
+      color: var(--text-color);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .mobile-menu-btn:hover {
+      color: var(--primary-color);
+    }
+    
+    /* Hero Section - MODIFIED */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 700px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      padding-top: 0;
+      margin-top: -90px; /* يعوض ارتفاع الهيدر */
+    }
+    
+    .hero-slider {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    
+    .hero-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
+    }
+    
+    .hero-slide::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(0, 76, 115, 0.7), rgba(46, 110, 52, 0.5));
+    }
+    
+    .hero-slide.active {
+      opacity: 1;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      color: white;
+      padding: 0 20px;
+      margin-top: 150px; /* إضافة هامش علوي لإنزال النص */
+    }
+    
+    /* تعديل حجم النص في الهيرو */
+    .hero-title {
+      font-size: 3rem; /* تم تقليل الحجم من 4rem */
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.5rem; /* تم تقليل الحجم من 1.8rem */
+      margin-bottom: 2.5rem;
+      opacity: 0.95;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+    
+    .hero-btns {
+      display: flex;
+      gap: 20px;
+      margin-top: 2rem;
+    }
+    
+    .scroll-down {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: bounce 2s infinite;
+      color: white;
+      font-size: 1.8rem;
+      z-index: 2;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.1);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0) translateX(-50%);
+      }
+      40% {
+        transform: translateY(-20px) translateX(-50%);
+      }
+      60% {
+        transform: translateY(-10px) translateX(-50%);
+      }
+    }
+    
+    /* About Section */
+    .about {
+      background-color: white;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+    }
+    
+    .about-text {
+      width: 100%;
+      max-width: 1000px;
+      text-align: center;
+    }
+    
+    .about-title {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--primary-color);
+      font-weight: 800;
+    }
+    
+    .about-description {
+      color: var(--gray-color);
+      margin-bottom: 2.5rem;
+      font-size: 1.2rem;
+      line-height: 1.8;
+    }
+    
+    /* Vision & Mission Section */
+    .vision-mission {
+      background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+      border-radius: 20px;
+      padding: 50px;
+      width: 100%;
+      max-width: 1200px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .vision-mission::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    }
+    
+    .vm-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      margin-top: 20px;
+    }
+    
+    .vm-card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      border: 1px solid #e2e8f0;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .vm-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+    
+    .vm-card:hover::before {
+      transform: scaleX(1);
+    }
+    
+    .vm-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+    
+    .vm-title {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+    }
+    
+    .vm-title i {
+      font-size: 2rem;
+      color: var(--secondary-color);
+    }
+    
+    .vm-content {
+      color: var(--gray-color);
+      line-height: 1.8;
+      flex-grow: 1;
+      font-size: 1.05rem;
+    }
+    
+    /* Services Section - MODIFIED for 3 cards per row */
+    .services {
+      background-color: #f8fafc;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .services::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.05"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="%23004C73"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    }
+    
+    .services-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      padding: 20px 0;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .service-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transform: translateY(0);
+      border: 1px solid #e2e8f0;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-15px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    .service-icon {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.8rem;
+      z-index: 2;
+      box-shadow: 0 5px 15px rgba(0, 76, 115, 0.3);
+    }
+    
+    .service-visual {
+      height: 180px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+    }
+    
+    .service-visual-icon {
+      font-size: 4rem;
+      color: var(--primary-color);
+      opacity: 0.7;
+      transition: var(--transition);
+    }
+    
+    .service-card:hover .service-visual-icon {
+      transform: scale(1.1);
+      opacity: 1;
+    }
+    
+    .service-content {
+      padding: 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .service-title {
+      font-size: 1.7rem;
+      margin-bottom: 1.2rem;
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+    
+    .service-description {
+      color: var(--gray-color);
+      margin-bottom: 1.8rem;
+      flex-grow: 1;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+    
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--primary-color);
+      font-weight: 700;
+      transition: var(--transition);
+      cursor: pointer;
+      margin-top: auto;
+      font-size: 1.05rem;
+    }
+    
+    .service-link i {
+      margin-right: 10px;
+      transition: var(--transition);
+    }
+    
+    .service-link:hover {
+      color: var(--primary-dark);
+    }
+    
+    .service-link:hover i {
+      transform: translateX(8px);
+    }
+    
+    /* Packages Section */
+    .packages {
+      background-color: white;
+      position: relative;
+    }
+    
+    .packages::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.03"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="%23004C73"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+    }
+    
+    .packages-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      margin-top: 3rem;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .package-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid #e2e8f0;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .package-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    .package-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 30px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .package-header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: rgba(255, 255, 255, 0.1);
+      transform: rotate(45deg);
+      transition: var(--transition);
+    }
+    
+    .package-card:hover .package-header::before {
+      transform: rotate(45deg) translate(20px, 20px);
+    }
+    
+    .package-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+      color: white;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: 0 5px 15px rgba(122, 193, 67, 0.3);
+    }
+    
+    .package-title {
+      font-size: 2rem;
+      margin-bottom: 0.8rem;
+      color: white;
+      font-weight: 800;
+    }
+    
+    .package-price {
+      font-size: 2.5rem;
+      font-weight: 900;
+      margin-bottom: 0;
+    }
+    
+    .package-price span {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    
+    .package-content {
+      padding: 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .package-features {
+      margin-bottom: 2.5rem;
+      flex-grow: 1;
+    }
+    
+    .package-feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      color: var(--gray-color);
+      font-size: 1.05rem;
+    }
+    
+    .package-feature i {
+      color: var(--success-color);
+      min-width: 22px;
+      font-size: 1.1rem;
+    }
+    
+    .package-footer {
+      padding: 0 30px 30px;
+      text-align: center;
+    }
+    
+    /* Video Library Section - MODIFIED for 3 cards per row */
+    .video-library {
+      background-color: #f8fafc;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .videos-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      padding: 20px 0;
+    }
+    
+    .video-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transform: translateY(0);
+    }
+    
+    .video-card:hover {
+      transform: translateY(-15px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    .video-thumbnail {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .video-thumbnail .placeholder {
+      color: var(--gray-color);
+      font-size: 1.3rem;
+      text-align: center;
+      padding: 20px;
+      font-weight: 600;
+    }
+    
+    .play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgba(0, 0, 0, 0.7);
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.8rem;
+      transition: var(--transition);
+      backdrop-filter: blur(5px);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .video-card:hover .play-icon {
+      background-color: var(--primary-color);
+      transform: translate(-50%, -50%) scale(1.1);
+      box-shadow: 0 10px 25px rgba(0, 76, 115, 0.4);
+    }
+    
+    .video-card-content {
+      padding: 25px;
+      flex-grow: 1;
+      text-align: center;
+    }
+    
+    .video-card-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.8rem;
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+    
+    .video-card-description {
+      color: var(--gray-color);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    
+    /* Blog Section - MODIFIED for 3 cards per row */
+    .blog {
+      background-color: white;
+      padding: 100px 0;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      padding: 20px 0;
+    }
+    
+    .blog-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transform: translateY(0);
+    }
+    
+    .blog-card:hover {
+      transform: translateY(-15px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    .blog-image {
+      height: 220px;
+      overflow: hidden;
+    }
+    
+    .blog-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .blog-card:hover .blog-image img {
+      transform: scale(1.1);
+    }
+    
+    .blog-content {
+      padding: 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .blog-title {
+      font-size: 1.7rem;
+      margin-bottom: 1.2rem;
+      color: var(--primary-color);
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    
+    .blog-excerpt {
+      color: var(--gray-color);
+      margin-bottom: 1.8rem;
+      flex-grow: 1;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+    
+    .blog-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--primary-color);
+      font-weight: 700;
+      transition: var(--transition);
+      cursor: pointer;
+      font-size: 1.05rem;
+    }
+    
+    .blog-link i {
+      margin-right: 10px;
+      transition: var(--transition);
+    }
+    
+    .blog-link:hover {
+      color: var(--primary-dark);
+    }
+    
+    .blog-link:hover i {
+      transform: translateX(8px);
+    }
+    
+    /* Consultation Section - REMOVED from home page */
+    
+    /* Clients Section */
+    .clients {
+      background-color: white;
+      padding: 100px 0;
+      overflow: hidden;
+    }
+    
+    .clients-slider {
+      padding: 40px 0;
+      position: relative;
+    }
+    
+    .clients-slider .swiper {
+      padding: 20px 10px 60px;
+    }
+    
+    .clients-slider .swiper-slide {
+      height: auto;
+    }
+    
+    .clients-slider .swiper-pagination {
+      bottom: 0;
+    }
+    
+    .clients-slider .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background-color: var(--primary-color);
+      opacity: 0.5;
+      transition: var(--transition);
+    }
+    
+    .clients-slider .swiper-pagination-bullet-active {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+    
+    .clients-slider .swiper-button-next,
+    .clients-slider .swiper-button-prev {
+      color: var(--primary-color);
+      background: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: var(--transition);
+    }
+    
+    .clients-slider .swiper-button-next:hover,
+    .clients-slider .swiper-button-prev:hover {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    .clients-slider .swiper-button-next:after,
+    .clients-slider .swiper-button-prev:after {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    
+    .client-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      padding: 40px 25px;
+      border: 1px solid #e2e8f0;
+      height: 100%;
+    }
+    
+    .client-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    .client-logo {
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 25px;
+    }
+    
+    .client-logo img {
+      max-height: 80px;
+      max-width: 200px;
+      object-fit: contain;
+      transition: var(--transition);
+    }
+    
+    .client-card:hover .client-logo img {
+      transform: scale(1.1);
+    }
+    
+    .client-name {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary-color);
+      margin-bottom: 10px;
+    }
+    
+    .client-sector {
+      color: var(--gray-color);
+      font-size: 1rem;
+      margin-bottom: 15px;
+      display: block;
+      font-weight: 600;
+    }
+    
+    .client-testimonial {
+      color: var(--gray-color);
+      font-style: italic;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+    
+    .client-stars {
+      color: var(--secondary-color);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    
+    /* Contact Section */
+    .contact {
+      background: linear-gradient(135deg, rgba(0, 76, 115, 0.9), rgba(46, 110, 52, 0.8)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+      color: white;
+      padding: 100px 0;
+      position: relative;
+    }
+    
+    .contact::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(51, 51, 51, 0.1);
+    }
+    
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+      align-items: stretch;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .contact-form-box {
+      background-color: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+      color: var(--text-color);
+      height: 100%;
+    }
+    
+    .contact-video-box {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+      height: 100%;
+      position: relative;
+    }
+    
+    .contact-video-box iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      min-height: 350px;
+    }
+    
+    .contact-info-map-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 50px;
+      align-items: stretch;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .contact-info-box {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    
+    .contact-title {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      font-weight: 800;
+    }
+    
+    .contact-details {
+      margin-bottom: 2.5rem;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+    
+    .contact-icon {
+      font-size: 1.5rem;
+      color: var(--secondary-color);
+      margin-top: 3px;
+    }
+    
+    .contact-text h4 {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    
+    .contact-text p {
+      opacity: 0.9;
+      font-size: 1.05rem;
+    }
+    
+    .social-media {
+      display: flex;
+      gap: 15px;
+      margin-top: 2.5rem;
+    }
+    
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: var(--transition);
+      font-size: 1.2rem;
+    }
+    
+    .social-link:hover {
+      background-color: var(--secondary-color);
+      transform: translateY(-5px);
+    }
+    
+    .map-container {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+      height: 100%;
+    }
+    
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      min-height: 350px;
+    }
+    
+    /* أنماط النماذج - تم إضافتها لإصلاح تنسيق استمارات طلب الخدمة */
+    .form-group {
+      margin-bottom: 25px;
+      position: relative;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--primary-color);
+      font-size: 1.05rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 15px 20px;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 1.05rem;
+      transition: var(--transition);
+      background-color: #f8fafc;
+      color: var(--text-color);
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 3px rgba(0, 76, 115, 0.1);
+      background-color: white;
+    }
+    
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    
+    .form-icon {
+      position: absolute;
+      left: 20px;
+      top: 45px;
+      color: var(--gray-color);
+      font-size: 1.2rem;
+    }
+    
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    
+    @media (max-width: 768px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .form-icon {
+        top: 43px;
+      }
+    }
+    
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.8);
+      z-index: 2000;
+      overflow-y: auto;
+      padding: 20px;
+    }
+    
+    .modal.active {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .modal-content {
+      background-color: white;
+      border-radius: 20px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+    }
+    
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 25px;
+      border-radius: 20px 20px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .modal-title {
+      font-size: 2.2rem;
+      margin: 0;
+      font-weight: 800;
+    }
+    
+    .close-modal {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .close-modal:hover {
+      transform: rotate(90deg);
+    }
+    
+    .modal-body {
+      padding: 40px;
+    }
+    
+    /* إزالة أنماط الصور من النوافذ المنبثقة للخدمات */
+    .modal-image {
+      display: none;
+    }
+    
+    /* إضافة أنماط جديدة للنوافذ المنبثقة للخدمات */
+    .modal-service-icon {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 2.2rem;
+      margin: 0 auto 25px;
+      box-shadow: 0 5px 15px rgba(0, 76, 115, 0.3);
+    }
+    
+    .modal-service-visual {
+      height: 180px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+      margin-bottom: 25px;
+      border-radius: 15px;
+    }
+    
+    .modal-service-visual-icon {
+      font-size: 5rem;
+      color: var(--primary-color);
+      opacity: 0.7;
+    }
+    
+    .modal-description {
+      color: var(--gray-color);
+      line-height: 1.8;
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+    }
+    
+    .modal-features {
+      margin: 35px 0;
+    }
+    
+    .modal-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+    
+    .modal-feature i {
+      color: var(--success-color);
+      margin-top: 5px;
+      font-size: 1.2rem;
+    }
+    
+    .modal-why {
+      background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+      border-radius: 15px;
+      padding: 25px;
+      margin-top: 35px;
+      border-right: 5px solid var(--secondary-color);
+    }
+    
+    /* Blog Modal */
+    .blog-modal-content {
+      background-color: white;
+      border-radius: 20px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+    }
+    
+    .blog-modal-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 25px;
+      border-radius: 20px 20px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .blog-modal-title {
+      font-size: 2.2rem;
+      margin: 0;
+      font-weight: 800;
+    }
+    
+    .blog-close-modal {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .blog-close-modal:hover {
+      transform: rotate(90deg);
+    }
+    
+    .blog-modal-body {
+      padding: 40px;
+    }
+    
+    .blog-modal-image {
+      width: 100%;
+      height: 350px;
+      border-radius: 15px;
+      overflow: hidden;
+      margin-bottom: 25px;
+    }
+    
+    .blog-modal-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .blog-modal-content-text {
+      color: var(--text-color);
+      line-height: 1.8;
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+    }
+    
+    .blog-meta {
+      display: flex;
+      justify-content: space-between;
+      margin: 25px 0;
+      color: var(--gray-color);
+      font-size: 1rem;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 15px 0;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .blog-tags {
+      display: flex;
+      gap: 12px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+    
+    .blog-tag {
+      background-color: #e2e8f0;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .blog-author {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 35px;
+      padding-top: 25px;
+      border-top: 1px solid #e2e8f0;
+    }
+    
+    .author-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: white;
+    }
+    
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 80px 0 20px;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+    
+    .footer-logo {
+      height: 70px;
+      margin-bottom: 25px;
+    }
+    
+    .footer-about p {
+      opacity: 0.8;
+      margin-bottom: 25px;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+    
+    .footer-title {
+      font-size: 1.8rem;
+      margin-bottom: 1.8rem;
+      position: relative;
+      font-weight: 800;
+    }
+    
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      right: 0;
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+      border-radius: 2px;
+    }
+    
+    .footer-links {
+      list-style: none;
+    }
+    
+    .footer-link {
+      display: block;
+      margin-bottom: 15px;
+      opacity: 0.8;
+      transition: var(--transition);
+      cursor: pointer;
+      font-size: 1.05rem;
+      padding: 5px 0;
+    }
+    
+    .footer-link:hover {
+      opacity: 1;
+      color: var(--secondary-color);
+      transform: translateX(-8px);
+    }
+    
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 18px;
+      opacity: 0.8;
+      font-size: 1.05rem;
+    }
+    
+    .footer-contact-icon {
+      color: var(--secondary-color);
+      font-size: 1.3rem;
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      opacity: 0.7;
+      font-size: 1rem;
+    }
+    
+    /* WhatsApp Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background: linear-gradient(135deg, #25d366, #128C7E);
+      color: white;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+      z-index: 100;
+      transition: var(--transition);
+      animation: pulse 2s infinite;
+    }
+    
+    .whatsapp-btn:hover {
+      transform: translateY(-5px) scale(1.1);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+    }
+    
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 8px 25px rgba(0, 76, 115, 0.4);
+      z-index: 100;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+    }
+    
+    .back-to-top.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 76, 115, 0.5);
+    }
+    
+    /* Progress Bars */
+    .progress-section {
+      margin-top: 60px;
+    }
+    
+    .progress-item {
+      margin-bottom: 30px;
+    }
+    
+    .progress-title {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    
+    .progress-bar {
+      height: 10px;
+      background-color: #e2e8f0;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      border-radius: 5px;
+      transition: width 1.5s ease-in-out;
+    }
+    
+    /* Team Section - تمت إزالة أيقونات التواصل الاجتماعي */
+    .team-section {
+      background-color: #f8fafc;
+      padding: 100px 0;
+    }
+    
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      padding: 20px 0;
+    }
+    
+    .team-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+      text-align: center;
+      padding-bottom: 30px;
+    }
+    
+    .team-card:hover {
+      transform: translateY(-15px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    .team-image {
+      height: 250px;
+      width: 100%;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gray-color);
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    
+    .team-image-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+    }
+    
+    .team-image-placeholder i {
+      font-size: 4rem;
+      margin-bottom: 15px;
+      color: var(--primary-color);
+      opacity: 0.5;
+    }
+    
+    .team-info {
+      padding: 0 25px;
+    }
+    
+    .team-name {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+    
+    .team-position {
+      color: var(--secondary-color);
+      margin-bottom: 15px;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    
+    .team-description {
+      color: var(--gray-color);
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+    
+    /* تمت إزالة أنماط team-social و team-social-link بالكامل */
+    
+    /* Responsive Styles - IMPROVED FOR BETTER RESPONSIVENESS */
+    @media (max-width: 1200px) {
+      .hero-title {
+        font-size: 2.8rem;
+      }
+      
+      .vm-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .section-title {
+        font-size: 2.5rem;
+      }
+      
+      .services-container,
+      .packages-container,
+      .videos-container,
+      .blog-container,
+      .team-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .page-services-container,
+      .page-videos-container,
+      .page-blog-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (max-width: 992px) {
+      .section {
+        padding: 80px 0;
+      }
+      
+      .section-title {
+        font-size: 2.2rem;
+      }
+      
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.3rem;
+      }
+      
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-info-map-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .services-container,
+      .videos-container,
+      .blog-container,
+      .packages-container,
+      .team-container,
+      .page-services-container,
+      .page-videos-container,
+      .page-blog-container {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      }
+      
+      .hero {
+        height: 85vh;
+        min-height: 600px;
+      }
+      
+      .hero-content {
+        margin-top: 120px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 85%;
+        max-width: 350px;
+        height: 100vh;
+        background-color: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 30px;
+        box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+        transition: var(--transition);
+        z-index: 1000;
+        overflow-y: auto;
+      }
+      
+      .nav-menu.active {
+        right: 0;
+      }
+      
+      .nav-link {
+        padding: 18px 0;
+        width: 100%;
+        font-size: 1.1rem;
+        border-bottom: 1px solid #f1f5f9;
+      }
+      
+      .hero {
+        height: 80vh;
+        min-height: 500px;
+        padding: 150px 0 100px;
+      }
+      
+      .hero-title {
+        font-size: 2.2rem;
+      }
+      
+      .hero-btns {
+        flex-direction: column;
+        gap: 15px;
+      }
+      
+      .contact-container {
+        flex-direction: column;
+      }
+      
+      .vm-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .services-container,
+      .videos-container,
+      .blog-container,
+      .packages-container,
+      .team-container,
+      .page-services-container,
+      .page-videos-container,
+      .page-blog-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .client-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+      }
+      
+      .vision-mission {
+        padding: 30px;
+      }
+      
+      .page-hero {
+        height: 250px;
+      }
+      
+      .page-title {
+        font-size: 2.8rem;
+      }
+      
+      .page-description {
+        font-size: 1.2rem;
+      }
+      
+      .page-services-container,
+      .page-videos-container,
+      .page-blog-container {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .hero-title {
+        font-size: 2rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.2rem;
+      }
+      
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+      
+      .section {
+        padding: 60px 0;
+      }
+      
+      .hero {
+        height: 75vh;
+        min-height: 450px;
+      }
+      
+      .hero-content {
+        margin-top: 100px;
+      }
+      
+      .page-hero {
+        height: 200px;
+      }
+      
+      .page-title {
+        font-size: 2.2rem;
+      }
+      
+      .page-description {
+        font-size: 1.1rem;
+      }
+      
+      .page-section-title {
+        font-size: 1.8rem;
+      }
+      
+      .page-feature {
+        padding: 25px;
+      }
+      
+      .page-feature-title {
+        font-size: 1.5rem;
+      }
+      
+      /* تحسين الأزرار على الشاشات الصغيرة */
+      .btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+      }
+      
+      .btn-show-more {
+        max-width: 200px;
+      }
+      
+      /* تحسين النوافذ المنبثقة على الشاشات الصغيرة */
+      .modal-content,
+      .blog-modal-content {
+        width: 95%;
+        max-height: 85vh;
+      }
+      
+      .modal-body,
+      .blog-modal-body {
+        padding: 25px;
+      }
+      
+      .modal-title,
+      .blog-modal-title {
+        font-size: 1.8rem;
+      }
+      
+      /* تحسين تخطيط النماذج على الشاشات الصغيرة */
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+      
+      .contact-form-box,
+      .contact-info-box {
+        padding: 25px;
+      }
+      
+      /* تحسين الروابط الاجتماعية على الشاشات الصغيرة */
+      .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+      }
+      
+      /* تحسين أزرار الواتساب والعودة للأعلى على الشاشات الصغيرة */
+      .whatsapp-btn {
+        width: 55px;
+        height: 55px;
+        font-size: 1.8rem;
+        bottom: 20px;
+        left: 20px;
+      }
+      
+      .back-to-top {
+        width: 50px;
+        height: 50px;
+        font-size: 1.6rem;
+        bottom: 20px;
+        right: 20px;
+      }
+    }
+    
+    @media (max-width: 400px) {
+      .hero-title {
+        font-size: 1.8rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .section-title {
+        font-size: 1.8rem;
+      }
+      
+      .section-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .vm-title,
+      .service-title,
+      .blog-title,
+      .team-name,
+      .client-name,
+      .video-card-title,
+      .package-title {
+        font-size: 1.4rem;
+      }
+      
+      .container {
+        padding: 0 15px;
+      }
+      
+      .page-hero {
+        height: 180px;
+      }
+      
+      .page-title {
+        font-size: 2rem;
+      }
+    }
+
+    /* أنماط سلايدر العملاء */
+    .clients-slider {
+      padding: 40px 0;
+      position: relative;
+    }
+    
+    .clients-slider .swiper {
+      padding: 20px 10px 60px;
+    }
+    
+    .clients-slider .swiper-slide {
+      height: auto;
+    }
+    
+    .clients-slider .swiper-pagination {
+      bottom: 0;
+    }
+    
+    .clients-slider .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background-color: var(--primary-color);
+      opacity: 0.5;
+      transition: var(--transition);
+    }
+    
+    .clients-slider .swiper-pagination-bullet-active {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+    
+    .clients-slider .swiper-button-next,
+    .clients-slider .swiper-button-prev {
+      color: var(--primary-color);
+      background: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: var(--transition);
+    }
+    
+    .clients-slider .swiper-button-next:hover,
+    .clients-slider .swiper-button-prev:hover {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    .clients-slider .swiper-button-next:after,
+    .clients-slider .swiper-button-prev:after {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    
+    @media (max-width: 768px) {
+      .clients-slider .swiper-button-next,
+      .clients-slider .swiper-button-prev {
+        display: none;
+      }
+    }
+
+    /* أنماط إضافية للنافذة المنبثقة للمدونات */
+    .blog-modal-content {
+      background-color: white;
+      border-radius: 20px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+    }
+    
+    .blog-modal-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 25px;
+      border-radius: 20px 20px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .blog-modal-title {
+      font-size: 2.2rem;
+      margin: 0;
+      font-weight: 800;
+    }
+    
+    .blog-close-modal {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .blog-close-modal:hover {
+      transform: rotate(90deg);
+    }
+    
+    .blog-modal-body {
+      padding: 40px;
+    }
+    
+    .blog-modal-image {
+      width: 100%;
+      height: 350px;
+      border-radius: 15px;
+      overflow: hidden;
+      margin-bottom: 25px;
+    }
+    
+    .blog-modal-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .blog-modal-content-text {
+      color: var(--text-color);
+      line-height: 1.8;
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+    }
+    
+    .blog-meta {
+      display: flex;
+      justify-content: space-between;
+      margin: 25px 0;
+      color: var(--gray-color);
+      font-size: 1rem;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 15px 0;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .blog-tags {
+      display: flex;
+      gap: 12px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+    
+    .blog-tag {
+      background-color: #e2e8f0;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .blog-author {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 35px;
+      padding-top: 25px;
+      border-top: 1px solid #e2e8f0;
+    }
+    
+    .author-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: white;
+    }
+    
+    /* أنماط الصفحات المنفصلة المحسنة */
+    .page-container {
+      padding: 120px 0 60px;
+      min-height: calc(100vh - 300px);
+      display: none;
+    }
+    
+    .page-container.active {
+      display: block;
+    }
+    
+    .page-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .page-hero {
+      position: relative;
+      height: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 60px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    
+    .page-hero-content {
+      max-width: 800px;
+      padding: 0 20px;
+    }
+    
+    .page-title {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      color: white;
+      font-weight: 800;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    }
+    
+    .page-description {
+      color: rgba(255, 255, 255, 0.95);
+      font-size: 1.4rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+    
+    .page-section {
+      margin-bottom: 80px;
+    }
+    
+    .page-section-title {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      color: var(--primary-color);
+      border-bottom: 3px solid var(--secondary-color);
+      padding-bottom: 15px;
+      display: inline-block;
+      font-weight: 800;
+    }
+    
+    .page-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 35px;
+      margin-top: 40px;
+    }
+    
+    .page-feature {
+      background: white;
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: var(--card-shadow);
+      transition: var(--transition);
+      border: 1px solid #e2e8f0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .page-feature::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+    
+    .page-feature:hover::before {
+      transform: scaleX(1);
+    }
+    
+    .page-feature:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    .page-feature-title {
+      font-size: 1.7rem;
+      margin-bottom: 1.2rem;
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-weight: 700;
+    }
+    
+    .page-feature-title i {
+      color: var(--secondary-color);
+      font-size: 2rem;
+    }
+    
+    .page-feature-content {
+      color: var(--gray-color);
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+    
+    .page-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 40px;
+      color: var(--primary-color);
+      font-weight: 700;
+      transition: var(--transition);
+      font-size: 1.1rem;
+      padding: 12px 25px;
+      border: 2px solid var(--primary-color);
+      border-radius: 50px;
+    }
+    
+    .page-back-link:hover {
+      background-color: var(--primary-color);
+      color: white;
+      transform: translateX(-8px);
+    }
+
+    /* أنماط إضافية للصفحات المنفصلة */
+    .page-services-container,
+    .page-videos-container,
+    .page-blog-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 بطاقات في السطر */
+      gap: 35px;
+      padding: 20px 0;
+    }
+
+    .page-service-card,
+    .page-video-card,
+    .page-blog-card {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transform: translateY(0);
+      border: 1px solid #e2e8f0;
+    }
+
+    .page-service-card:hover,
+    .page-video-card:hover,
+    .page-blog-card:hover {
+      transform: translateY(-15px);
+      box-shadow: var(--card-hover-shadow);
+    }
+    
+    /* تأثيرات إضافية */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .staggered-fade-in > * {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .staggered-fade-in.visible > * {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .staggered-fade-in.visible > *:nth-child(1) { transition-delay: 0.1s; }
+    .staggered-fade-in.visible > *:nth-child(2) { transition-delay: 0.2s; }
+    .staggered-fade-in.visible > *:nth-child(3) { transition-delay: 0.3s; }
+    .staggered-fade-in.visible > *:nth-child(4) { transition-delay: 0.4s; }
+    .staggered-fade-in.visible > *:nth-child(5) { transition-delay: 0.5s; }
+    .staggered-fade-in.visible > *:nth-child(6) { transition-delay: 0.6s; }
+    
+    /* تحسينات إضافية للتجاوب */
+    @media (max-width: 1400px) {
+      .container {
+        max-width: 1200px;
+      }
+    }
+    
+    @media (max-width: 1600px) {
+      .container {
+        max-width: 1300px;
+      }
+    }
+    
+    /* تحسين عرض الصور في الهيرو على جميع الشاشات */
+    .hero-slide {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    
+    /* تحسينات للفيديو على الشاشات الصغيرة */
+    .contact-video-box iframe,
+    .map-container iframe {
+      min-height: 300px;
+    }
+    
+    @media (max-width: 480px) {
+      .contact-video-box iframe,
+      .map-container iframe {
+        min-height: 250px;
+      }
+    }
+    
+    /* تحسينات للهيدر على الشاشات الصغيرة */
+    @media (max-width: 768px) {
+      header {
+        height: 80px;
+      }
+      
+      header.scrolled {
+        height: 70px;
+      }
+      
+      .logo {
+        height: 80px;
+      }
+      
+      header.scrolled .logo {
+        height: 45px;
+      }
+    }
+    
+    /* تحسينات للفوتر على الشاشات الصغيرة */
+    @media (max-width: 768px) {
+      footer {
+        padding: 60px 0 20px;
+      }
+      
+      .footer-content {
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+      
+      .footer-title {
+        font-size: 1.6rem;
+      }
+    }
+    
+    /* تحسينات لبطاقات الخدمات على الشاشات الصغيرة */
+    @media (max-width: 480px) {
+      .service-card,
+      .package-card,
+      .video-card,
+      .blog-card,
+      .team-card,
+      .page-service-card,
+      .page-video-card,
+      .page-blog-card {
+        border-radius: 15px;
+      }
+      
+      .service-content,
+      .package-content,
+      .blog-content,
+      .team-info,
+      .video-card-content {
+        padding: 20px;
+      }
+      
+      .service-visual,
+      .blog-image,
+      .team-image,
+      .video-thumbnail {
+        height: 160px;
+      }
+      
+      .service-visual-icon {
+        font-size: 3rem;
+      }
+    }
+    
+    /* تحسينات للقوائم على الشاشات الصغيرة */
+    @media (max-width: 480px) {
+      .nav-menu {
+        width: 80%;
+        max-width: 300px;
+        padding: 30px 20px;
+      }
+      
+      .nav-link {
+        font-size: 1rem;
+        padding: 15px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header id="main-header">
+    <div class="container header-content">
+      <a href="#" class="logo-link" id="home-link">
+        <img src="F:\موقع السحاب\WhatsApp Image 2025-10-02 at 6.19.56 AM.jpeg" alt="قمم السحاب للحلول التقنية" class="logo">
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#" class="nav-link active" data-page="home">الرئيسية</a>
+        <!-- تم حذف زر "من نحن" -->
+        <a href="#" class="nav-link" data-page="services">الخدمات</a>
+        <a href="#" class="nav-link" data-page="packages">الباقات</a>
+        <a href="#" class="nav-link" data-page="videos">مكتبة الفيديو</a>
+        <a href="#" class="nav-link" data-page="blog">المدونة</a>
+        <a href="#" class="nav-link" data-page="team">فريق العمل</a>
+        <a href="#" class="nav-link" data-page="clients">عملاؤنا</a>
+        <!-- تم حذف زر "طلب خدمة" -->
+        <a href="#" class="nav-link" data-page="contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- الصفحة الرئيسية -->
+  <div id="home-page" class="page-container active">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('D:\\موقع السخاب\\img-tech\\techincal1.png.jpeg');"></div>
+        <div class="hero-slide" style="background-image: url('D:\\موقع السخاب\\img-tech\\techincal2.png.jpeg');"></div>
+        <div class="hero-slide" style="background-image: url('D:\\موقع السخاب\\img-tech\\techincal3.png.jpeg');"></div>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">قمم السحاب للحلول التقنية</h1>
+        <p class="hero-subtitle">شريكك الموثوق في رحلة التحول الرقمي والابتكار التقني</p>
+        <div class="hero-btns">
+          <a href="#" class="btn btn-primary" data-page="contact">تواصل معنا</a>
+          <a href="#" class="btn btn-outline" data-page="services">استكشف خدماتنا</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section-title fade-in">من نحن</h2>
+        <p class="section-subtitle fade-in">شركة قمم السحاب للحلول التقنية، شريكك الموثوق لتحقيق التحول الرقمي والتميز التقني</p>
+        
+        <div class="about-content">
+          <div class="about-text fade-in">
+            <h3 class="about-title">رواد في الحلول التقنية والرقمنة</h3>
+            <p class="about-description">
+              نحن في (قمم السحاب للحلول التقنية) نعمل في مجال تقديم الحلول التقنية المختلفة والرقمنة والاستشارات التقنية والتدريب وتوفير الأجهزة الإلكترونية التي تساهم بشكل فعال في تحقيق أهداف عملائنا وتلبي طموحاتهم ورغباتهم واحتياجاتهم، وذلك من خلال فريق عمل يتميّز بالكفاءة والفاعلية التقنية والمؤهلات العلمية والخبرات المهنية.
+            </p>
+          </div>
+          
+          <div class="vision-mission staggered-fade-in">
+            <div class="vm-container">
+              <div class="vm-card">
+                <h3 class="vm-title"><i class="fas fa-eye"></i> رؤيتنا</h3>
+                <p class="vm-content">بناء بيئة رقمية تقود عملائنا لتحقيق النمو والتطور المستدام محلياً وإقليمياً وعالمياً.</p>
+              </div>
+              
+              <div class="vm-card">
+                <h3 class="vm-title"><i class="fas fa-bullseye"></i> رسالتنا</h3>
+                <p class="vm-content">نسعى في (قمم السحاب للحلول التقنية) لتقديم حلول تقنية مبتكرة وفعالة تواكب متطلبات واحتياجات السوق.</p>
+              </div>
+              
+              <div class="vm-card">
+                <h3 class="vm-title"><i class="fas fa-star"></i> قيمنا</h3>
+                <p class="vm-content">التحسين المستمر، العمل بروح فريق العمل، إسناد الأمر إلى أهله، الكفاءة، الفاعلية، المسؤولية، الشفافية، التكامل الرأسي والأفقي، الجودة، التميز.</p>
+              </div>
+              
+              <div class="vm-card">
+                <h3 class="vm-title"><i class="fas fa-handshake"></i> أهدافنا</h3>
+                <p class="vm-content">المساهمة بشكل فعال في رقمنة المنظمات والحوسبة السحابية لتحقيق أهدافها والوصول بها إلى منصات التميز المؤسسي.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section-title fade-in">خدماتنا التقنية</h2>
+        <p class="section-subtitle fade-in">نقدم مجموعة متكاملة من الخدمات التقنية لتطوير أعمالك وتحقيق التحول الرقمي</p>
+        
+        <div class="services-container staggered-fade-in">
+          <!-- عرض 3 خدمات فقط في الصفحة الرئيسية -->
+          <div class="service-card">
+            <div class="service-icon">1</div>
+            <div class="service-visual">
+              <i class="fas fa-laptop-code service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">التحول الرقمي وبناء خارطة التحول</h3>
+              <p class="service-description">نساعدك في الانتقال إلى العصر الرقمي من خلال وضع استراتيجيات محكمة تناسب احتياجات مؤسستك.</p>
+              <a href="#" class="service-link" data-service="1">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="service-card">
+            <div class="service-icon">2</div>
+            <div class="service-visual">
+              <i class="fas fa-database service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">حلول إدارة البيانات والذكاء الاصطناعي</h3>
+              <p class="service-description">نعمل على تطوير حلول متقدمة لتحليل البيانات، مما يسهل اتخاذ قرارات مستنيرة.</p>
+              <a href="#" class="service-link" data-service="2">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="service-card">
+            <div class="service-icon">3</div>
+            <div class="service-visual">
+              <i class="fas fa-shield-alt service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">استشارات وحلول الأمن السيبراني</h3>
+              <p class="service-description">نقدم استشارات متخصصة لحماية بياناتك ومعلوماتك الحساسة من التهديدات السيبرانية.</p>
+              <a href="#" class="service-link" data-service="3">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" class="btn btn-show-more" data-page="services">عرض جميع الخدمات</a>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages section" id="packages">
+      <div class="container">
+        <h2 class="section-title fade-in">باقاتنا التقنية</h2>
+        <p class="section-subtitle fade-in">اختر الباقة المناسبة لاحتياجات مؤسستك وابدأ رحلة التحول الرقمي</p>
+        
+        <div class="packages-container staggered-fade-in">
+          <div class="package-card">
+            <div class="package-badge">الأكثر شيوعاً</div>
+            <div class="package-header">
+              <h3 class="package-title">الباقة الأساسية</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> تشخيص تقني شامل</div>
+                <div class="package-feature"><i class="fas fa-check"></i> خطة تحول رقمي مقترحة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> 4 جلسات استشارية شهرياً</div>
+                <div class="package-feature"><i class="fas fa-check"></i> متابعة أسبوعية عن بعد</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تقرير شهري مفصل</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة الأساسية">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="package-card">
+            <div class="package-header">
+              <h3 class="package-title">الباقة المتقدمة</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> جميع مزايا الباقة الأساسية</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تصميم لوحات تحكم مخصصة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> 8 جلسات استشارية شهرياً</div>
+                <div class="package-feature"><i class="fas fa-check"></i> متابعة يومية عن بعد</div>
+                <div class="package-feature"><i class="fas fa-check"></i> دعم فني على مدار الساعة</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة المتقدمة">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="package-card">
+            <div class="package-header">
+              <h3 class="package-title">الباقة الشاملة</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> جميع مزايا الباقة المتقدمة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> استشارات ميدانية أسبوعية</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تدريب فريق العمل</div>
+                <div class="package-feature"><i class="fas fa-check"></i> حلول أمن سيبراني متكاملة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> شهادة تميز تقني</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة الشاملة">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Library Section -->
+    <section class="video-library section" id="video-library">
+      <div class="container">
+        <h2 class="section-title fade-in">مكتبة الفيديوهات</h2>
+        <p class="section-subtitle fade-in">استمع إلى خبرائنا في مجال الحلول التقنية واستفد من خبراتهم</p>
+        
+        <div class="videos-container staggered-fade-in">
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">فيديو توضيحي عن التحول الرقمي</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">مقدمة في التحول الرقمي</h3>
+              <p class="video-card-description">تعرف على أهمية التحول الرقمي لمؤسستك</p>
+            </div>
+          </div>
+          
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">كيفية تطبيق الأمن السيبراني</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">أساسيات الأمن السيبراني</h3>
+              <p class="video-card-description">كيف تحمي مؤسستك من التهديدات الإلكترونية</p>
+            </div>
+          </div>
+          
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">استراتيجيات الذكاء الاصطناعي</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">الذكاء الاصطناعي في الأعمال</h3>
+              <p class="video-card-description">كيف تستفيد من الذكاء الاصطناعي في مؤسستك</p>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" class="btn btn-show-more" data-page="videos">عرض جميع الفيديوهات</a>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog section" id="blog">
+      <div class="container">
+        <h2 class="section-title fade-in">مدونة قمم السحاب</h2>
+        <p class="section-subtitle fade-in">أحدث المقالات والنصائح في مجال الحلول التقنية والتحول الرقمي</p>
+        
+        <div class="blog-container staggered-fade-in">
+          <!-- عرض 3 مدونات فقط في الصفحة الرئيسية -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="التحول الرقمي">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">التحول الرقمي: رحلة لا خيار فيها</h3>
+              <p class="blog-excerpt">كيف يمكن للتحول الرقمي أن يعزز كفاءة وفعالية المؤسسات في العصر الرقمي.</p>
+              <a href="#" class="blog-link" data-blog="1">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الأمن السيبراني">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">الأمن السيبراني ودوره في حماية المؤسسات</h3>
+              <p class="blog-excerpt">كيف تساعد حلول الأمن السيبراني المؤسسات على التكيف مع التهديدات الإلكترونية.</p>
+              <a href="#" class="blog-link" data-blog="2">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الذكاء الاصطناعي">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">أهمية الذكاء الاصطناعي في تحليل البيانات</h3>
+              <p class="blog-excerpt">لماذا يعتبر الذكاء الاصطناعي من أهم أدوات تحليل البيانات في العصر الحديث.</p>
+              <a href="#" class="blog-link" data-blog="3">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" class="btn btn-show-more" data-page="blog">عرض جميع المقالات</a>
+      </div>
+    </section>
+
+    <!-- Team Section - تمت إزالة أيقونات التواصل الاجتماعي -->
+    <section class="team-section section" id="team">
+      <div class="container">
+        <h2 class="section-title fade-in">فريق العمل</h2>
+        <p class="section-subtitle fade-in">تعرف على فريقنا المتميز من الخبراء والمتخصصين في مجال الحلول التقنية</p>
+        
+        <div class="team-container staggered-fade-in">
+          <!-- عضو فريق 1 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">أحمد محمد</h3>
+              <p class="team-position">مدير تقنية المعلومات</p>
+              <p class="team-description">خبير في التحول الرقمي وإدارة المشاريع التقنية، يحمل شهادة ماجستير في هندسة البرمجيات.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 2 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">سارة أحمد</h3>
+              <p class="team-position">خبيرة الأمن السيبراني</p>
+              <p class="team-description">متخصصة في أمن المعلومات والشبكات، حاصلة على شهادات عالمية في الأمن السيبراني.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 3 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">محمد علي</h3>
+              <p class="team-position">مهندس برمجيات</p>
+              <p class="team-description">متخصص في تطوير تطبيقات الويب والجوال، يملك خبرة أكثر من 8 سنوات في المجال.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 4 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">فاطمة خالد</h3>
+              <p class="team-position">محللة بيانات</p>
+              <p class="team-description">متخصصة في تحليل البيانات واستخراج الرؤى، حاصلة على شهادة في علم البيانات والذكاء الاصطناعي.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 5 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">خالد عبدالله</h3>
+              <p class="team-position">خبير استشارات تقنية</p>
+              <p class="team-description">متخصص في تقديم الاستشارات التقنية للمؤسسات، يملك خبرة واسعة في تحليل احتياجات العملاء.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 6 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">نورة سعيد</h3>
+              <p class="team-position">مدربة تقنية</p>
+              <p class="team-description">متخصصة في تدريب الفرق التقنية، حاصلة على شهادات تدريبية معتمدة من مؤسسات عالمية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients section" id="clients">
+      <div class="container">
+        <h2 class="section-title fade-in">عملاؤنا</h2>
+        <p class="section-subtitle fade-in">نفتخر بثقة هذه الشركات والمؤسسات الرائدة فينا</p>
+        
+        <div class="clients-slider">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <!-- العميل 1 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+1" alt="عميل 1">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">ساعدتنا حلول قمم السحاب على تحسين أدائنا التقني بنسبة 50% خلال ستة أشهر فقط.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 2 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+2" alt="عميل 2">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <p class="client-testimonial">التحول الرقمي الذي نفذه فريق قمم السحاب غير مسار شركتنا بالكامل للأفضل.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 3 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+3" alt="عميل 3">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">حلول الأمن السيبراني ساعدتنا في حماية بياناتنا بنسبة 99%.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 4 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+4" alt="عميل 4">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">باقة التحول الرقمي ساعدتنا في تحسين تجربة الطلاب بنسبة 40%.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 5 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+5" alt="عميل 5">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">حلول إدارة البيانات ساعدتنا في تقليل وقت معالجة المعلومات بنسبة 60%.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- إضافة أسهم التنقل -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            
+            <!-- إضافة نقاط التصفّح -->
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section-title fade-in">تواصل معنا</h2>
+        <p class="section-subtitle fade-in">نحن هنا لمساعدتك في أي استفسار أو طلب خدمة</p>
+        
+        <!-- الجزء العلوي: النموذج والفيديو جنبًا إلى جنب -->
+        <div class="contact-container">
+          <!-- نموذج التواصل - تم إصلاح التنسيق -->
+          <div class="contact-form-box fade-in">
+            <h3 class="contact-title">أرسل رسالة</h3>
+            <form id="contactForm" class="contact-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name">الاسم بالكامل</label>
+                  <input type="text" id="name" name="name" required>
+                  <i class="fas fa-user form-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                  <label for="company">اسم المؤسسة</label>
+                  <input type="text" id="company" name="company" required>
+                  <i class="fas fa-building form-icon"></i>
+                </div>
+              </div>
+              
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="email">البريد الإلكتروني</label>
+                  <input type="email" id="email" name="email" required>
+                  <i class="fas fa-envelope form-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone">رقم الجوال</label>
+                  <input type="tel" id="phone" name="phone" required>
+                  <i class="fas fa-phone form-icon"></i>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="service">نوع الخدمة المطلوبة</label>
+                <select id="service" name="service" required>
+                  <option value="">اختر الخدمة</option>
+                  <option value="consultation">استشارة تقنية</option>
+                  <option value="digital-transformation">تحول رقمي</option>
+                  <option value="cybersecurity">أمن سيبراني</option>
+                  <option value="software-development">تطوير برمجيات</option>
+                  <option value="training">تدريب تقني</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">الرسالة</label>
+                <textarea id="message" name="message" rows="5" placeholder="أخبرنا أكثر عن احتياجاتك التقنية..."></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الطلب</button>
+            </form>
+          </div>
+          
+          <!-- الفيديو التعريفي -->
+          <div class="contact-video-box fade-in">
+            <video width="100%" height="100%" controls>
+              <source src="D:\موقع السخاب\img-tech\techincal-video.mp4" type="video/mp4">
+              متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+          </div>
+        </div>
+        
+        <!-- الجزء السفلي: معلومات التواصل والخريطة -->
+        <div class="contact-info-map-container">
+          <!-- معلومات التواصل -->
+          <div class="contact-info-box fade-in">
+            <h3 class="contact-title">معلومات التواصل</h3>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>العنوان</h4>
+                  <p>السودان _ الخرطوم _امدرمان شارع الوداي </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>الهاتف</h4>
+                  <p>+249916037971</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>البريد الإلكتروني</h4>
+                  <p>technicalsolutions977@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>ساعات العمل</h4>
+                  <p>الأحد - الخميس: 8 ص -3 م</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-media">
+              <a href="https://www.facebook.com/QimTech1" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://tiktok.com/@qimtech1" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="https://www.linkedin.com/in/qimtech1" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:technicalsolutions977@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          
+          <!-- خريطة الموقع -->
+          <div class="map-container fade-in">
+            <iframe src="https://maps.app.goo.gl/eWdsJ3nJaXNzEreR6" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- صفحة من نحن المحسنة -->
+  <div id="about-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">من نحن</h1>
+          <p class="page-description">شركة قمم السحاب للحلول التقنية، شريكك الموثوق لتحقيق التحول الرقمي والتميز التقني</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">رواد في الحلول التقنية والرقمنة</h2>
+        <p>نحن في (قمم السحاب للحلول التقنية) نعمل في مجال تقديم الحلول التقنية المختلفة والرقمنة والاستشارات التقنية والتدريب وتوفير الأجهزة الإلكترونية التي تساهم بشكل فعال في تحقيق أهداف عملائنا وتلبي طموحاتهم ورغباتهم واحتياجاتهم، وذلك من خلال فريق عمل يتميّز بالكفاءة والفاعلية التقنية والمؤهلات العلمية والخبرات المهنية.</p>
+        
+        <div class="page-features">
+          <div class="page-feature">
+            <h3 class="page-feature-title"><i class="fas fa-eye"></i> رؤيتنا</h3>
+            <p class="page-feature-content">بناء بيئة رقمية تقود عملائنا لتحقيق النمو والتطور المستدام محلياً وإقليمياً وعالمياً.</p>
+          </div>
+          
+          <div class="page-feature">
+            <h3 class="page-feature-title"><i class="fas fa-bullseye"></i> رسالتنا</h3>
+            <p class="page-feature-content">نسعى في (قمم السحاب للحلول التقنية) لتقديم حلول تقنية مبتكرة وفعالة تواكب متطلبات واحتياجات السوق.</p>
+          </div>
+          
+          <div class="page-feature">
+            <h3 class="page-feature-title"><i class="fas fa-star"></i> قيمنا</h3>
+            <p class="page-feature-content">التحسين المستمر – العمل بروح الفريق – إسناد الأمر إلى أهله – الكفاءة – الفاعلية – المسؤولية – الشفافية – التكامل الرأسي والأفقي – الجودة – التميز.</p>
+          </div>
+          
+          <div class="page-feature">
+            <h3 class="page-feature-title"><i class="fas fa-handshake"></i> أهدافنا الإستراتيجية</h3>
+            <p class="page-feature-content">- المساهمة بشكل فعال في رقمنة المنظمات والحوسبة السحابية لتحقيق أهدافها والوصول بها إلى منصات التميز المؤسسي.<br>
+            - تقديم حلول تقنية حديثة متكاملة وشاملة ذات موثوقية وكفاءة عالية لجميع عملائنا.<br>
+            - الريادة والتميز في مجال الرقمنة والتحول الرقمي لضمان نمو منظمات الأعمال وازدهار المجتمعات.</p>
+          </div>
+          
+          <div class="page-feature">
+            <h3 class="page-feature-title"><i class="fas fa-trophy"></i> ما يُميّزنا</h3>
+            <p class="page-feature-content">تقديم خدمات تقنية شاملة ذات قيمة وجودة عالية تعمل على النهوض والارتقاء بمتطلبات وتطلعات وطموحات ورغبات عملائنا من خلال تفهّم مشكلاتهم وتحليلها وتقديم حلول إبداعية مبتكرة ذات موثوقية عالية، بغرض الوصول بهم لأسواق جديدة وتحسين حصتهم السوقية والتنافسية، من خلال فريق عمل محترف ومنسجم يتميز بالكفاءة والفاعلية والمهنية.</p>
+          </div>
+        </div>
+        
+        <div class="progress-section">
+          <h3 class="page-section-title">نسب الإنجاز لدينا</h3>
+          
+          <div class="progress-item">
+            <div class="progress-title">
+              <span>النهوض والإرتقاء بمتطلبات وتطلعات وطموحات عملائنا</span>
+              <span>95%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 95%"></div>
+            </div>
+          </div>
+          
+          <div class="progress-item">
+            <div class="progress-title">
+              <span>تفهّم المشكلات وتقديم حلول مبتكرة</span>
+              <span>97%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 97%"></div>
+            </div>
+          </div>
+          
+          <div class="progress-item">
+            <div class="progress-title">
+              <span>الوصول لأسواق جديدة وتحسين الحصة السوقية</span>
+              <span>93%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 93%"></div>
+            </div>
+          </div>
+          
+          <div class="progress-item">
+            <div class="progress-title">
+              <span>فريق عمل محترف ذو كفاءة عالية</span>
+              <span>96%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 96%"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="page-feature">
+          <h3 class="page-feature-title"><i class="fas fa-bullseye"></i> التحديات</h3>
+          <p class="page-feature-content">لا نجاح لـ (قمم السحاب للحلول التقنية) إلا بالوصول بعملائنا إلى مرحلة (المنفعة الواقعية الملموسة) وتحقيق التنمية المستدامة. ويعتبر ذلك التحدي الرئيس لنا لنرتقي (معاً) إلى منصات التميز المؤسسي والشخصي.</p>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة الخدمات المحسنة -->
+  <div id="services-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">خدماتنا</h1>
+          <p class="page-description">نقدم مجموعة متكاملة من الخدمات التقنية لتطوير أعمالك وتحقيق التحول الرقمي</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">خدماتنا التقنية المتكاملة</h2>
+        <p>نحن في شركة قمم السحاب للحلول التقنية نقدم مجموعة متكاملة من الخدمات التقنية التي تساعد مؤسستك على تحقيق التحول الرقمي والنمو المستدام. تعتمد خدماتنا على أحدث التقنيات وأفضل الممارسات العالمية.</p>
+        
+        <div class="page-services-container">
+          <!-- عرض جميع الخدمات في صفحة الخدمات -->
+          <div class="page-service-card">
+            <div class="service-icon">1</div>
+            <div class="service-visual">
+              <i class="fas fa-laptop-code service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">التحول الرقمي وبناء خارطة التحول</h3>
+              <p class="service-description">نساعدك في الانتقال إلى العصر الرقمي من خلال وضع استراتيجيات محكمة تناسب احتياجات مؤسستك.</p>
+              <a href="#" class="service-link page-service-link" data-service="1">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-service-card">
+            <div class="service-icon">2</div>
+            <div class="service-visual">
+              <i class="fas fa-database service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">حلول إدارة البيانات وتحليلها والذكاء الاصطناعي</h3>
+              <p class="service-description">نعمل على تطوير حلول متقدمة لتحليل البيانات، مما يسهل اتخاذ قرارات مستنيرة.</p>
+              <a href="#" class="service-link page-service-link" data-service="2">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-service-card">
+            <div class="service-icon">3</div>
+            <div class="service-visual">
+              <i class="fas fa-shield-alt service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">استشارات وحلول الأمن السيبراني</h3>
+              <p class="service-description">نقدم استشارات متخصصة لحماية بياناتك ومعلوماتك الحساسة من التهديدات السيبرانية.</p>
+              <a href="#" class="service-link page-service-link" data-service="3">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-service-card">
+            <div class="service-icon">4</div>
+            <div class="service-visual">
+              <i class="fas fa-chart-line service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">حلول ذكاء الأعمال والدعم الفني</h3>
+              <p class="service-description">نقدم خدمات ذكاء الأعمال التي تساعد على تحسين الأداء العام، بالإضافة إلى دعم فني متواصل.</p>
+              <a href="#" class="service-link page-service-link" data-service="4">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-service-card">
+            <div class="service-icon">5</div>
+            <div class="service-visual">
+              <i class="fas fa-tachometer-alt service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">تصميم لوحات التحكم والقياس (Dashboards)</h3>
+              <p class="service-description">نساعدك في تصميم لوحات تحكم مبتكرة لتقديم رؤى فورية حول مؤشرات الأداء.</p>
+              <a href="#" class="service-link page-service-link" data-service="5">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-service-card">
+            <div class="service-icon">6</div>
+            <div class="service-visual">
+              <i class="fas fa-chart-bar service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">تصميم بطاقة قياس مؤشرات الأداء الرئيسية (KPIs)</h3>
+              <p class="service-description">نعمل على إنشاء بطاقات KPIs مخصصة لقياس الأداء وتحقيق الأهداف.</p>
+              <a href="#" class="service-link page-service-link" data-service="6">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">7</div>
+            <div class="service-visual">
+              <i class="fas fa-server service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">إدارة البنية التحتية لتقنية المعلومات</h3>
+              <p class="service-description">نساعد في إدارة وصيانة بنية تحتية تكنولوجية فعالة.</p>
+              <a href="#" class="service-link page-service-link" data-service="7">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">8</div>
+            <div class="service-visual">
+              <i class="fas fa-project-diagram service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">التخطيط الاستراتيجي ووضع خطط تقنية</h3>
+              <p class="service-description">نعمل على وضع استراتيجيات تقنية تدعم تحقيق أهدافك التجارية.</p>
+              <a href="#" class="service-link page-service-link" data-service="8">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">9</div>
+            <div class="service-visual">
+              <i class="fas fa-code service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">تصميم وتطوير البرمجيات والمواقع</h3>
+              <p class="service-description">نعمل على تطوير برمجيات مخصصة تلبي احتياجاتك الخاصة.</p>
+              <a href="#" class="service-link page-service-link" data-service="9">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">10</div>
+            <div class="service-visual">
+              <i class="fas fa-mobile-alt service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">تصميم وبرمجة تطبيقات الجوال</h3>
+              <p class="service-description">نساعدك في تطوير تطبيقات جوال مبتكرة لتعزيز تواجدك الرقمي.</p>
+              <a href="#" class="service-link page-service-link" data-service="10">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">11</div>
+            <div class="service-visual">
+              <i class="fas fa-paint-brush service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">التصميم وصناعة المحتوى</h3>
+              <p class="service-description">نقدم خدمات تصميم متكاملة تشمل الهوية البصرية والشعارات وتصاميم المنتجات.</p>
+              <a href="#" class="service-link page-service-link" data-service="11">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+
+          <div class="page-service-card">
+            <div class="service-icon">12</div>
+            <div class="service-visual">
+              <i class="fas fa-cogs service-visual-icon"></i>
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">الأجهزة والخدمات المتعلقة بها</h3>
+              <p class="service-description">نوفر مجموعة من الأجهزة والخدمات المتعلقة بها مثل أجهزة الكاشير والبصمة وكاميرات المراقبة.</p>
+              <a href="#" class="service-link page-service-link" data-service="12">المزيد من التفاصيل <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة الباقات المحسنة -->
+  <div id="packages-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">باقاتنا التقنية</h1>
+          <p class="page-description">اختر الباقة المناسبة لاحتياجات مؤسستك وابدأ رحلة التحول الرقمي</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">باقات تقنية مصممة خصيصًا لاحتياجاتك</h2>
+        <p>نقدم مجموعة من الباقات التقنية المصممة خصيصًا لتلبية احتياجات مؤسستك. اختر الباقة التي تناسبك واستفد من خبراتنا في تحقيق التحول الرقمي.</p>
+        
+        <div class="packages-container">
+          <div class="package-card">
+            <div class="package-badge">الأكثر شيوعاً</div>
+            <div class="package-header">
+              <h3 class="package-title">الباقة الأساسية</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> تشخيص تقني شامل</div>
+                <div class="package-feature"><i class="fas fa-check"></i> خطة تحول رقمي مقترحة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> 4 جلسات استشارية شهرياً</div>
+                <div class="package-feature"><i class="fas fa-check"></i> متابعة أسبوعية عن بعد</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تقرير شهري مفصل</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة الأساسية">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="package-card">
+            <div class="package-header">
+              <h3 class="package-title">الباقة المتقدمة</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> جميع مزايا الباقة الأساسية</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تصميم لوحات تحكم مخصصة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> 8 جلسات استشارية شهرياً</div>
+                <div class="package-feature"><i class="fas fa-check"></i> متابعة يومية عن بعد</div>
+                <div class="package-feature"><i class="fas fa-check"></i> دعم فني على مدار الساعة</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة المتقدمة">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="package-card">
+            <div class="package-header">
+              <h3 class="package-title">الباقة الشاملة</h3>
+            </div>
+            <div class="package-content">
+              <div class="package-features">
+                <div class="package-feature"><i class="fas fa-check"></i> جميع مزايا الباقة المتقدمة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> استشارات ميدانية أسبوعية</div>
+                <div class="package-feature"><i class="fas fa-check"></i> تدريب فريق العمل</div>
+                <div class="package-feature"><i class="fas fa-check"></i> حلول أمن سيبراني متكاملة</div>
+                <div class="package-feature"><i class="fas fa-check"></i> شهادة تميز تقني</div>
+              </div>
+              <div class="package-footer">
+                <a href="#" class="btn btn-primary btn-request-service" data-package="الباقة الشاملة">اختر هذه الباقة</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة مكتبة الفيديو المحسنة -->
+  <div id="videos-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">مكتبة الفيديو</h1>
+          <p class="page-description">استمع إلى خبرائنا في مجال الحلول التقنية واستفد من خبراتهم</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">فيديوهات تعليمية وتقنية</h2>
+        <p>في مكتبة الفيديو الخاصة بنا، نقدم مجموعة متنوعة من المحتوى التعليمي والتقني الذي يساعدك على فهم مفاهيم الحلول التقنية وتطبيقها في مؤسستك.</p>
+        
+        <div class="page-videos-container">
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">فيديو توضيحي عن التحول الرقمي</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">مقدمة في التحول الرقمي</h3>
+              <p class="video-card-description">تعرف على أهمية التحول الرقمي لمؤسستك</p>
+            </div>
+          </div>
+          
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">كيفية تطبيق الأمن السيبراني</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">أساسيات الأمن السيبراني</h3>
+              <p class="video-card-description">كيف تحمي مؤسستك من التهديدات الإلكترونية</p>
+            </div>
+          </div>
+          
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">استراتيجيات الذكاء الاصطناعي</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">الذكاء الاصطناعي في الأعمال</h3>
+              <p class="video-card-description">كيف تستفيد من الذكاء الاصطناعي في مؤسستك</p>
+            </div>
+          </div>
+          
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">إدارة البيانات وتحليلها</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">إدارة البيانات وتحليلها</h3>
+              <p class="video-card-description">كيف تدير وتحلل البيانات في مؤسستك</p>
+            </div>
+          </div>
+          
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">تطوير البرمجيات والتطبيقات</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">تطوير البرمجيات والتطبيقات</h3>
+              <p class="video-card-description">كيف تطور برمجيات وتطبيقات فعالة</p>
+            </div>
+          </div>
+          
+          <div class="page-video-card">
+            <div class="video-thumbnail">
+              <div class="placeholder">تصميم لوحات التحكم والقياس</div>
+              <div class="play-icon"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="video-card-content">
+              <h3 class="video-card-title">تصميم لوحات التحكم والقياس</h3>
+              <p class="video-card-description">كيف تصمم لوحات تحكم فعالة لمؤسستك</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة المدونة المحسنة -->
+  <div id="blog-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">مدونة قمم السحاب</h1>
+          <p class="page-description">أحدث المقالات والنصائح في مجال الحلول التقنية والتحول الرقمي</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">مقالات واستشارات تقنية</h2>
+        <p>في مدونتنا، نشارككم أحدث الأفكار والاستراتيجيات في مجال الحلول التقنية والتحول الرقمي. استفيدوا من خبراتنا لتحقيق التميز في مؤسستكم.</p>
+        
+        <div class="page-blog-container">
+          <!-- عرض جميع المدونات في صفحة المدونات -->
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="التحول الرقمي">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">التحول الرقمي: رحلة لا خيار فيها</h3>
+              <p class="blog-excerpt">كيف يمكن للتحول الرقمي أن يعزز كفاءة وفعالية المؤسسات في العصر الرقمي.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="1">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الأمن السيبراني">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">الأمن السيبراني ودوره في حماية المؤسسات</h3>
+              <p class="blog-excerpt">كيف تساعد حلول الأمن السيبراني المؤسسات على التكيف مع التهديدات الإلكترونية.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="2">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الذكاء الاصطناعي">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">أهمية الذكاء الاصطناعي في تحليل البيانات</h3>
+              <p class="blog-excerpt">لماذا يعتبر الذكاء الاصطناعي من أهم أدوات تحليل البيانات في العصر الحديث.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="3">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="إدارة البيانات">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">أهمية إدارة البيانات في المؤسسات الحديثة</h3>
+              <p class="blog-excerpt">كيف يمكن لإدارة البيانات أن تساعد في تحسين كفاءة المؤسسة وتحقيق أهدافها.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="4">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="تطوير البرمجيات">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">تطوير البرمجيات: مفتاح النجاح التقني</h3>
+              <p class="blog-excerpt">كيف يمكن لتطوير البرمجيات أن يوجه مؤسستك نحو تحقيق أهدافها التقنية.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="5">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+          
+          <div class="page-blog-card">
+            <div class="blog-image">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="التدريب التقني">
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">التدريب التقني: تحديات وفرص للمؤسسات</h3>
+              <p class="blog-excerpt">كيف يمكن للمؤسسات الاستفادة من التدريب التقني لتحسين كفاءتها وتوسيع نطاق عملها.</p>
+              <a href="#" class="blog-link page-blog-link" data-blog="6">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة فريق العمل - تمت إزالة أيقونات التواصل الاجتماعي -->
+  <div id="team-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">فريق العمل</h1>
+          <p class="page-description">تعرف على فريقنا المتميز من الخبراء والمتخصصين في مجال الحلول التقنية</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">فريقنا المتميز</h2>
+        <p>نفتخر بفريقنا المتميز من الخبراء والمتخصصين الذين يعملون بكل تفانٍ لتقديم أفضل الحلول التقنية لعملائنا. كل عضو في فريقنا يتمتع بخبرة واسعة ومهارات متخصصة في مجاله.</p>
+        
+        <div class="team-container">
+          <!-- عضو فريق 1 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">أحمد محمد</h3>
+              <p class="team-position">مدير تقنية المعلومات</p>
+              <p class="team-description">خبير في التحول الرقمي وإدارة المشاريع التقنية، يحمل شهادة ماجستير في هندسة البرمجيات.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 2 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">سارة أحمد</h3>
+              <p class="team-position">خبيرة الأمن السيبراني</p>
+              <p class="team-description">متخصصة في أمن المعلومات والشبكات، حاصلة على شهادات عالمية في الأمن السيبراني.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 3 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">محمد علي</h3>
+              <p class="team-position">مهندس برمجيات</p>
+              <p class="team-description">متخصص في تطوير تطبيقات الويب والجوال، يملك خبرة أكثر من 8 سنوات في المجال.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 4 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">فاطمة خالد</h3>
+              <p class="team-position">محللة بيانات</p>
+              <p class="team-description">متخصصة في تحليل البيانات واستخراج الرؤى، حاصلة على شهادة في علم البيانات والذكاء الاصطناعي.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 5 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">خالد عبدالله</h3>
+              <p class="team-position">خبير استشارات تقنية</p>
+              <p class="team-description">متخصص في تقديم الاستشارات التقنية للمؤسسات، يملك خبرة واسعة في تحليل احتياجات العملاء.</p>
+            </div>
+          </div>
+          
+          <!-- عضو فريق 6 -->
+          <div class="team-card">
+            <div class="team-image">
+              <div class="team-image-placeholder">
+                <i class="fas fa-user-circle"></i>
+                <p>أضف صورة العضو هنا</p>
+                <small>يوصى بأبعاد 400×400 بكسل</small>
+              </div>
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">نورة سعيد</h3>
+              <p class="team-position">مدربة تقنية</p>
+              <p class="team-description">متخصصة في تدريب الفرق التقنية، حاصلة على شهادات تدريبية معتمدة من مؤسسات عالمية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة عملاؤنا المحسنة -->
+  <div id="clients-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">عملاؤنا</h1>
+          <p class="page-description">نفتخر بثقة هذه الشركات والمؤسسات الرائدة فينا</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">شركاء النجاح</h2>
+        <p>نفتخر بثقة الشركات والمؤسسات الرائدة التي اختارتنا كشريك استراتيجي لتحقيق التحول الرقمي. تعرف على بعض عملائنا واستمع إلى تجاربهم معنا.</p>
+        
+        <div class="clients-slider">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <!-- العميل 1 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+1" alt="عميل 1">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">ساعدتنا حلول قمم السحاب على تحسين أدائنا التقني بنسبة 50% خلال ستة أشهر فقط.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 2 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+2" alt="عميل 2">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <p class="client-testimonial">التحول الرقمي الذي نفذه فريق قمم السحاب غير مسار شركتنا بالكامل للأفضل.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 3 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+3" alt="عميل 3">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">حلول الأمن السيبراني ساعدتنا في حماية بياناتنا بنسبة 99%.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 4 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+4" alt="عميل 4">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">باقة التحول الرقمي ساعدتنا في تحسين تجربة الطلاب بنسبة 40%.</p>
+                </div>
+              </div>
+              
+              <!-- العميل 5 -->
+              <div class="swiper-slide">
+                <div class="client-card">
+                  <div class="client-logo">
+                    <img src="https://via.placeholder.com/200x80/004C73/FFFFFF?text=Client+5" alt="عميل 5">
+                  </div>
+                  <h3 class="client-name">@@@@@@@@@@@@@@@@@</h3>
+                  <span class="client-sector">@@@@@@@@@@@@@@@@@@</span>
+                  <div class="client-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="client-testimonial">حلول إدارة البيانات ساعدتنا في تقليل وقت معالجة المعلومات بنسبة 60%.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- إضافة أسهم التنقل -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            
+            <!-- إضافة نقاط التصفّح -->
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- صفحة تواصل معنا المحسنة -->
+  <div id="contact-page" class="page-container">
+    <div class="page-content">
+      <div class="page-hero">
+        <div class="page-hero-content">
+          <h1 class="page-title">تواصل معنا</h1>
+          <p class="page-description">نحن هنا لمساعدتك في أي استفسار أو طلب خدمة</p>
+        </div>
+      </div>
+      
+      <div class="page-section">
+        <h2 class="page-section-title">ابق على تواصل معنا</h2>
+        <p>نحن هنا للإجابة على استفساراتك وتقديم الدعم الذي تحتاجه. لا تتردد في التواصل معنا عبر أي من القنوات المتاحة أدناه.</p>
+        
+        <!-- الجزء العلوي: النموذج والفيديو جنبًا إلى جنب -->
+        <div class="contact-container">
+          <!-- نموذج التواصل - تم إصلاح التنسيق -->
+          <div class="contact-form-box">
+            <h3 class="contact-title">أرسل رسالة</h3>
+            <form id="contactFormPage" class="contact-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contact-name-page">الاسم الكامل</label>
+                  <input type="text" id="contact-name-page" required>
+                  <i class="fas fa-user form-icon"></i>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email-page">البريد الإلكتروني</label>
+                  <input type="email" id="contact-email-page" required>
+                  <i class="fas fa-envelope form-icon"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject-page">الموضوع</label>
+                <input type="text" id="contact-subject-page" required>
+                <i class="fas fa-tag form-icon"></i>
+              </div>
+              <div class="form-group">
+                <label for="contact-message-page">الرسالة</label>
+                <textarea id="contact-message-page" rows="5" required></textarea>
+                <i class="fas fa-comment form-icon"></i>
+              </div>
+              <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+            </form>
+          </div>
+          
+          <!-- الفيديو التعريفي -->
+          <div class="contact-video-box">
+            <video width="100%" height="100%" controls>
+              <source src="D:\موقع السخاب\img-tech\techincal-video.mp4" type="video/mp4">
+              متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+          </div>
+        </div>
+        
+        <!-- الجزء السفلي: معلومات التواصل والخريطة -->
+        <div class="contact-info-map-container">
+          <!-- معلومات التواصل -->
+          <div class="contact-info-box">
+            <h3 class="contact-title">معلومات التواصل</h3>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>العنوان</h4>
+                  <p>السودان_ الخرطوم _ امدرمان شارع الوداي</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>الهاتف</h4>
+                  <p>+249916037971</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>البريد الإلكتروني</h4>
+                  <p>technicalsolutions977@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>ساعات العمل</h4>
+                  <p>الأحد - الخميس: 8 ص - 3 م</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-media">
+              <a href="https://www.facebook.com/QimTech1" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://tiktok.com/@qimtech1" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="https://www.linkedin.com/in/qimtech1" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:technicalsolutions977@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          
+          <!-- خريطة الموقع -->
+          <div class="map-container">
+            <iframe src="https://maps.app.goo.gl/eWdsJ3nJaXNzEreR6" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#" class="page-back-link" data-page="home"><i class="fas fa-arrow-right"></i> العودة إلى الرئيسية</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <img src="F:\موقع السحاب\WhatsApp Image 2025-10-02 at 6.19.56 AM.jpeg" alt="قمم السحاب للحلول التقنية" class="footer-logo">
+          <p>
+            شركة متخصصة في تقديم الحلول التقنية المختلفة والرقمنة والاستشارات التقنية والتدريب وتوفير الأجهزة الإلكترونية لتحقيق التحول الرقمي والتميز التقني.
+          </p>
+          <div class="social-media">
+            <a href="https://www.facebook.com/QimTech1" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://tiktok.com/@qimtech1" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.linkedin.com/in/qimtech1" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:technicalsolutions977@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">روابط سريعة</h3>
+          <ul>
+            <li><a href="#" class="footer-link" data-page="home">الرئيسية</a></li>
+            <li><a href="#" class="footer-link" data-page="services">الخدمات</a></li>
+            <li><a href="#" class="footer-link" data-page="packages">الباقات</a></li>
+            <li><a href="#" class="footer-link" data-page="team">فريق العمل</a></li>
+            <li><a href="#" class="footer-link" data-page="blog">المدونة</a></li>
+            <li><a href="#" class="footer-link" data-page="contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">خدماتنا</h3>
+          <ul>
+            <li><a href="#" class="footer-link" data-page="services">التحول الرقمي</a></li>
+            <li><a href="#" class="footer-link" data-page="services">حلول إدارة البيانات</a></li>
+            <li><a href="#" class="footer-link" data-page="services">الأمن السيبراني</a></li>
+            <li><a href="#" class="footer-link" data-page="services">تطوير البرمجيات</a></li>
+            <li><a href="#" class="footer-link" data-page="services">التدريب التقني</a></li>
+            <li><a href="#" class="footer-link" data-page="services">الأجهزة التقنية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3 class="footer-title">معلومات التواصل</h3>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon"></i>
+            <span>السودان _ الخرطوم _ امدرمان شارع الودادي</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone footer-contact-icon"></i>
+            <span>+249916037971</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon"></i>
+            <span>technicalsolutions977@gmail.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock footer-contact-icon"></i>
+            <span>الأحد - الخميس: 8 ص - 3 م</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 شركة قمم السحاب للحلول التقنية. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/249916037971" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <!-- Modal -->
+  <div class="modal" id="serviceModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalServiceTitle">عنوان الخدمة</h3>
+        <button class="close-modal" id="closeModal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalServiceBody">
+        <!-- Content will be loaded dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Modal -->
+  <div class="modal" id="blogModal">
+    <div class="blog-modal-content">
+      <div class="blog-modal-header">
+        <h3 class="blog-modal-title" id="modalBlogTitle">عنوان المدونة</h3>
+        <button class="blog-close-modal" id="closeBlogModal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="blog-modal-body" id="modalBlogBody">
+        <!-- Content will be loaded dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Request Service Modal - تم إصلاح التنسيق -->
+  <div class="modal" id="requestServiceModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">طلب خدمة</h3>
+        <button class="close-modal" id="closeRequestModal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form id="requestServiceForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="request-name">الاسم بالكامل</label>
+              <input type="text" id="request-name" name="name" required>
+              <i class="fas fa-user form-icon"></i>
+            </div>
+            
+            <div class="form-group">
+              <label for="request-company">اسم المؤسسة</label>
+              <input type="text" id="request-company" name="company" required>
+              <i class="fas fa-building form-icon"></i>
+            </div>
+          </div>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="request-email">البريد الإلكتروني</label>
+              <input type="email" id="request-email" name="email" required>
+              <i class="fas fa-envelope form-icon"></i>
+            </div>
+            
+            <div class="form-group">
+              <label for="request-phone">رقم الجوال</label>
+              <input type="tel" id="request-phone" name="phone" required>
+              <i class="fas fa-phone form-icon"></i>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="request-service-type">نوع الخدمة المطلوبة</label>
+            <select id="request-service-type" name="service-type" required>
+              <option value="">اختر الخدمة</option>
+              <option value="consultation">استشارة تقنية</option>
+              <option value="digital-transformation">تحول رقمي</option>
+              <option value="cybersecurity">أمن سيبراني</option>
+              <option value="software-development">تطوير برمجيات</option>
+              <option value="training">تدريب تقني</option>
+              <option value="package">باقة تقنية</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="request-package">الباقة المختارة (إن وجدت)</label>
+            <input type="text" id="request-package" name="package" readonly>
+          </div>
+          
+          <div class="form-group">
+            <label for="request-message">الرسالة</label>
+            <textarea id="request-message" name="message" rows="5" placeholder="أخبرنا أكثر عن احتياجاتك التقنية..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال طلب الخدمة</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const navMenu = document.getElementById('navMenu');
+      
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => {
+          navMenu.classList.toggle('active');
+          document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : 'auto';
+        });
+      }
+      
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        });
+      });
+      
+      // Header scroll effect
+      const header = document.getElementById('main-header');
+      
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 100) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+      
+      // Hero Slider
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.hero-slide');
+      const slideCount = slides.length;
+      
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.remove('active');
+          if (i === index) {
+            slide.classList.add('active');
+          }
+        });
+      }
+      
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slideCount;
+        showSlide(currentSlide);
+      }
+      
+      // Start slideshow
+      if (slides.length > 0) {
+        showSlide(0);
+        setInterval(nextSlide, 5000);
+      }
+      
+      // Scroll animations
+      const fadeElements = document.querySelectorAll('.fade-in');
+      const staggeredElements = document.querySelectorAll('.staggered-fade-in');
+      
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+      
+      const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, observerOptions);
+      
+      fadeElements.forEach(el => fadeObserver.observe(el));
+      staggeredElements.forEach(el => fadeObserver.observe(el));
+      
+      // Show More Functionality - now redirects to separate pages
+      const showMoreButtons = document.querySelectorAll('.btn-show-more');
+      
+      showMoreButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
+          e.preventDefault();
+          const pageId = button.getAttribute('data-page');
+          showPage(pageId);
+        });
+      });
+      
+      // Package selection functionality - Updated to open service request modal
+      const packageButtons = document.querySelectorAll('.btn-request-service');
+      
+      packageButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          const packageName = this.getAttribute('data-package');
+          
+          // Open service request modal with package pre-filled
+          openRequestServiceModal(packageName);
+        });
+      });
+      
+      // Service Data
+      const servicesData = {
+        1: {
+          title: "التحول الرقمي وبناء خارطة التحول",
+          icon: "fas fa-laptop-code",
+          description: "نساعدك في الانتقال إلى العصر الرقمي من خلال وضع استراتيجيات محكمة تناسب احتياجات مؤسستك. نعمل على تحليل العمليات الحالية وتحديد فرص التحسين الرقمي وبناء خارطة طريق واضحة للتحول.",
+          features: [
+            "تحليل شامل للعمليات الحالية وتحديد فرص التحسين الرقمي",
+            "بناء استراتيجية تحول رقمي مخصصة لمؤسستك",
+            "تحديد الأدوات والتقنيات المناسبة لاحتياجاتك",
+            "وضع خارطة طريق واضحة للتحول الرقمي",
+            "متابعة تنفيذ استراتيجية التحول وتحديثها باستمرار"
+          ],
+          why: "يُعدُّ التحول الرقمي ضرورة حتمية للمؤسسات التي ترغب في البقاء competitive في السوق. يساعد في تحسين الكفاءة وتقليل التكاليف وزيادة المرونة والقدرة على التكيف مع التغيرات السريعة في بيئة الأعمال."
+        },
+        2: {
+          title: "حلول إدارة البيانات وتحليلها والذكاء الاصطناعي",
+          icon: "fas fa-database",
+          description: "نعمل على تطوير حلول متقدمة لتحليل البيانات، مما يسهل اتخاذ قرارات مستنيرة. نستخدم أحدث تقنيات الذكاء الاصطناعي والتعلم الآلي لتحويل البيانات إلى رؤى قابلة للتنفيذ.",
+          features: [
+            "تصميم وتنفيذ أنظمة إدارة البيانات المتكاملة",
+            "تحليل البيانات باستخدام تقنيات الذكاء الاصطناعي",
+            "تطوير نماذج تنبؤية للتنبؤ بالاتجاهات المستقبلية",
+            "تصميم لوحات تحكم تفاعلية لعرض البيانات",
+            "توفير رؤى قابلة للتنفيذ لتحسين الأداء"
+          ],
+          why: "تساعد حلول إدارة البيانات والذكاء الاصطناعي في تحسين عملية اتخاذ القرارات وتحديد فرص النمو وزيادة الكفاءة التشغيلية. تعتبر البيانات اليوم أحد أهم الأصول للمؤسسات الناجحة."
+        },
+        3: {
+          title: "استشارات وحلول الأمن السيبراني",
+          icon: "fas fa-shield-alt",
+          description: "نقدم استشارات متخصصة لحماية بياناتك ومعلوماتك الحساسة من التهديدات السيبرانية. نعمل على تطوير استراتيجيات أمنية شاملة وتنفيذ حلول حماية متقدمة.",
+          features: [
+            "تقييم شامل لمخاطر الأمن السيبراني",
+            "تطوير استراتيجيات أمنية شاملة",
+            "تنفيذ حلول حماية متقدمة من التهديدات",
+            "مراقبة مستمرة للأنظمة واكتشاف التهديدات",
+            "تدريب الموظفين على أفضل ممارسات الأمن السيبراني"
+          ],
+          why: "يزداد عدد التهديدات السيبرانية وتعقيدها يوماً بعد يوم. حماية بياناتك ومعلوماتك الحساسة أصبحت ضرورة حتمية للحفاظ على سمعة مؤسستك وتجنب الخسائر المالية والقانونية."
+        },
+        4: {
+          title: "حلول ذكاء الأعمال والدعم الفني",
+          icon: "fas fa-chart-line",
+          description: "نقدم خدمات ذكاء الأعمال التي تساعد على تحسين الأداء العام، بالإضافة إلى دعم فني متواصل. نعمل على تحويل البيانات إلى رؤى استراتيجية تساعد في اتخاذ القرارات.",
+          features: [
+            "تحليل البيانات وتحويلها إلى رؤى استراتيجية",
+            "تصميم لوحات تحكم تفاعلية لمؤشرات الأداء",
+            "توفير دعم فني متواصل لحل المشكلات التقنية",
+            "تحسين العمليات التشغيلية باستخدام تحليلات البيانات",
+            "تقديم تقارير دورية عن أداء المؤسسة"
+          ],
+          why: "يساعد ذكاء الأعمال في تحسين عملية اتخاذ القرارات وتحديث فرص النمو وزيادة الكفاءة التشغيلية. الدعم الفني المتواصل يضمن استمرارية العمل دون انقطاع."
+        },
+        5: {
+          title: "تصميم لوحات التحكم والقياس (Dashboards)",
+          icon: "fas fa-tachometer-alt",
+          description: "نساعدك في تصميم لوحات تحكم مبتكرة لتقديم رؤى فورية حول مؤشرات الأداء. نعمل على تطوير لوحات تحكم تفاعلية وسهلة الاستخدام تعرض البيانات بشكل مرئي وجذاب.",
+          features: [
+            "تصميم لوحات تحكم مخصصة لمؤشرات الأداء",
+            "عرض البيانات بشكل مرئي وجذاب",
+            "توفير رؤى فورية حول أداء المؤسسة",
+            "إمكانية التفاعل مع البيانات والتحليل التفصيلي",
+            "تكامل مع مصادر البيانات المختلفة"
+          ],
+          why: "توفر لوحات التحكم رؤية شاملة وفورية لأداء المؤسسة، مما يساعد في اتخاذ قرارات سريعة ومستنيرة. تعتبر أداة أساسية للإدارة الفعالة في العصر الرقمي."
+        },
+        6: {
+          title: "تصميم بطاقة قياس مؤشرات الأداء الرئيسية (KPIs)",
+          icon: "fas fa-chart-bar",
+          description: "نعمل على إنشاء بطاقات KPIs مخصصة لقياس الأداء وتحقيق الأهداف. نحدد المؤشرات المناسبة لمؤسستك ونصمم نظام قياس فعال لتتبع التقدم نحو الأهداف.",
+          features: [
+            "تحديد مؤشرات الأداء الرئيسية المناسبة لمؤسستك",
+            "تصميم بطاقات قياس أداء مخصصة",
+            "وضع أهداف واضحة وقابلة للقياس",
+            "تتبع التقدم نحو تحقيق الأهداف",
+            "توفير تقارير دورية عن أداء المؤسسة"
+          ],
+          why: "تساعد مؤشرات الأداء الرئيسية في توجيه جهود المؤسسة نحو تحقيق أهدافها الاستراتيجية. توفر إطاراً لقياس الأداء وتحسينه باستمرار."
+        },
+        7: {
+          title: "إدارة البنية التحتية لتقنية المعلومات",
+          icon: "fas fa-server",
+          description: "نساعد في إدارة وصيانة بنية تحتية تكنولوجية فعالة. نعمل على تحسين أداء الأنظمة وضمان استقرارها وأمانها.",
+          features: [
+            "إدارة وصيانة البنية التحتية لتقنية المعلومات",
+            "تحسين أداء الأنظمة وضمان استقرارها",
+            "تنفيذ حلول أمنية لحماية البنية التحتية",
+            "مراقبة مستمرة لأداء الأنظمة",
+            "توفير دعم فني متواصل"
+          ],
+          why: "تعتبر البنية التحتية لتقنية المعلومات أساس عمل المؤسسات الحديثة. إدارتها الفعالة تضمن استمرارية العمل وتحسين الأداء وتقليل التكاليف."
+        },
+        8: {
+          title: "التخطيط الاستراتيجي ووضع خطط تقنية",
+          icon: "fas fa-project-diagram",
+          description: "نعمل على وضع استراتيجيات تقنية تدعم تحقيق أهدافك التجارية. نربط بين الأهداف الاستراتيجية والتقنيات المناسبة لتحقيقها.",
+          features: [
+            "تحليل الأهداف الاستراتيجية للمؤسسة",
+            "وضع استراتيجيات تقنية تدعم تحقيق الأهداف",
+            "تحديد التقنيات المناسبة لاحتياجات المؤسسة",
+            "وضع خطط تنفيذية واضحة",
+            "متابعة تنفيذ الخطط وتقييم النتائج"
+          ],
+          why: "يساعد التخطيط الاستراتيجي التقني في توجيه استثمارات المؤسسة نحو التقنيات التي تدعم تحقيق أهدافها. يضمن تحقيق أقصى استفادة من الموارد التقنية."
+        },
+        9: {
+          title: "تصميم وتطوير البرمجيات والمواقع",
+          icon: "fas fa-code",
+          description: "نعمل على تطوير برمجيات مخصصة تلبي احتياجاتك الخاصة. نصمم ونطور حلول برمجية مبتكرة وفعالة تساعد في تحسين عملياتك.",
+          features: [
+            "تحليل احتياجات المؤسسة وتصميم حلول برمجية مخصصة",
+            "تطوير برمجيات وتطبيقات متكاملة",
+            "تصميم وبرمجة مواقع ويب احترافية",
+            "اختبار البرمجيات وضمان جودتها",
+            "توفير دعم وصيانة مستمرة للبرمجيات"
+          ],
+          why: "تساعد البرمجيات المخصصة في أتمتة العمليات وتحسين الكفاءة وتقليل التكاليف. تعتبر استثماراً مهماً لتحقيق النمو المستدام."
+        },
+        10: {
+          title: "تصميم وبرمجة تطبيقات الجوال",
+          icon: "fas fa-mobile-alt",
+          description: "نساعدك في تطوير تطبيقات جوال مبتكرة لتعزيز تواجدك الرقمي. نعمل على تصميم وتطوير تطبيقات تلبي احتياجات مستخدميك.",
+          features: [
+            "تحليل احتياجات المستخدمين وتصميم تطبيقات مخصصة",
+            "تطوير تطبيقات جوال لأنظمة iOS وAndroid",
+            "تصميم واجهات مستخدم جذابة وسهلة الاستخدام",
+            "اختبار التطبيقات وضمان جودتها",
+            "توفير دعم وصيانة مستمرة للتطبيقات"
+          ],
+          why: "تعتبر تطبيقات الجوال وسيلة فعالة للوصول إلى العملاء وتحسين تجربتهم. تساعد في زيادة التفاعل وتحقيق النمو."
+        },
+        11: {
+          title: "التصميم وصناعة المحتوى",
+          icon: "fas fa-paint-brush",
+          description: "نقدم خدمات تصميم متكاملة تشمل الهوية البصرية والشعارات وتصاميم المنتجات. نعمل على إنشاء محتوى جذاب وفعال يعزز من تواجدك في السوق.",
+          features: [
+            "تصميم هوية بصرية متكاملة للمؤسسة",
+            "إنشاء شعارات فريدة تعكس قيم المؤسسة",
+            "تصميم مواد تسويقية وجرافيكية",
+            "إعداد محتوى مرئي ونصي جذاب",
+            "تصميم تجارب مستخدم محسنة"
+          ],
+          why: "يساعد التصميم الجيد والمحتوى الفعال في بناء صورة قوية للمؤسسة وجذب العملاء. يعزز من التواجد في السوق ويزيد من المبيعات."
+        },
+        12: {
+          title: "الأجهزة والخدمات المتعلقة بها",
+          icon: "fas fa-cogs",
+          description: "نوفر مجموعة من الأجهزة والخدمات المتعلقة بها مثل أجهزة الكاشير والبصمة وكاميرات المراقبة. نقدم حلولاً متكاملة تشمل التوريد والتركيب والصيانة.",
+          features: [
+            "توفير أجهزة تقنية متطورة مثل أجهزة الكاشير والبصمة",
+            "تركيب وتشغيل أنظمة المراقبة والأمن",
+            "توفير خدمات صيانة مستمرة للأجهزة",
+            "تدريب الموظفين على استخدام الأجهزة",
+            "توفير قطع غيار وخدمات دعم فني"
+          ],
+          why: "تساعد الأجهزة التقنية في أتمتة العمليات وتحسين الكفاءة وتقليل التكاليف. تعتبر استثماراً مهماً لتحسين الأداء التشغيلي."
+        }
+      };
+
+      // Blog Data
+      const blogsData = {
+        1: {
+          title: "التحول الرقمي: رحلة لا خيار فيها",
+          image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>في عصر التحول الرقمي، أصبحت التكنولوجيا جزءًا لا يتجزأ من عمليات المؤسسات. لقد تطورت الأدوات التقنية لتصبح شريكًا أساسيًا في تحقيق النجاح المؤسسي.</p>
+            
+            <h4>كيف يعزز التحول الرقمي كفاءة المؤسسات؟</h4>
+            
+            <p>يساعد التحول الرقمي في تحسين العمليات التشغيلية وتقليل التكاليف وزيادة الكفاءة. كما يفتح المجال لتطوير منتجات وخدمات جديدة وزيادة المرونة والقدرة على التكيف مع التغيرات السريعة في بيئة الأعمال.</p>
+            
+            <p>أصبحت المنصات الرقمية وسيلة فعالة للتواصل مع العملاء وتقديم الخدمات، مما يضمن تجربة مستخدم محسنة ورضا عملاء أعلى.</p>
+            
+            <h4>مراحل التحول الرقمي:</h4>
+            
+            <ol>
+              <li><strong>التشخيص والتحليل:</strong> تقييم الوضع الحالي وتحديد فرص التحسين.</li>
+              <li><strong>وضع الاستراتيجية:</strong> تطوير خطة تحول رقمي مخصصة للمؤسسة.</li>
+              <li><strong>التنفيذ:</strong> تطبيق الحلول التقنية وتحسين العمليات.</li>
+              <li><strong>التقييم والتحسين:</strong> متابعة النتائج وتحسين الاستراتيجية باستمرار.</li>
+            </ol>
+            
+            <p>يعتبر التحول الرقمي اليوم ركيزة أساسية لنجاح المؤسسات في العصر الحديث، حيث يمكنها من تقديم خدمات أفضل وتحسين الكفاءة وزيادة القدرة التنافسية.</p>
+          `,
+          date: "15 سبتمبر 2025",
+          author: "أحمد محمد",
+          tags: ["تحول رقمي", "تقنية", "كفاءة"]
+        },
+        2: {
+          title: "الأمن السيبراني ودوره في حماية المؤسسات",
+          image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>تواجه المؤسسات اليوم تهديدات سيبرانية متنوعة تتراوح بين هجمات البرمجيات الخبيثة إلى محاولات الاختراق وسرقة البيانات. في هذا السياق، تلعب حلول الأمن السيبراني دورًا محوريًا في حماية المؤسسات من هذه التهديدات.</p>
+            
+            <h4>أهم التهديدات السيبرانية التي تواجه المؤسسات اليوم:</h4>
+            
+            <ul>
+              <li>هجمات البرمجيات الخبيثة والفيروسات</li>
+              <li>محاولات الاختراق وسرقة البيانات</li>
+              <li>هجمات التصيد الاحتيالي</li>
+              <li>هجمات حجب الخدمة</li>
+              <li>استغلال الثغرات الأمنية في الأنظمة</li>
+            </ul>
+            
+            <h4>كيف تساعد حلول الأمن السيبراني في حماية المؤسسات?</h4>
+            
+            <p>تقدم حلول الأمن السيبراني حماية شاملة تساعد المؤسسات على:</p>
+            
+            <ul>
+              <li>حماية البيانات والمعلومات الحساسة</li>
+              <li>منع الوصول غير المصرح به إلى الأنظمة</li>
+              <li>اكتشاف التهديدات والاستجابة لها بسرعة</li>
+              <li>الامتثال للمتطلبات التنظيمية والتشريعية</li>
+              <li>بناء ثقافة أمنية داخل المؤسسة</li>
+            </ul>
+            
+            <p>بفضل الخبرة الواسعة والمعرفة المتخصصة، تساعد حلول الأمن السيبراني المؤسسات على حماية أصولها الرقمية والحفاظ على سمعتها وتجنب الخسائر المالية والقانونية.</p>
+          `,
+          date: "8 أغسطس 2025",
+          author: "سارة أحمد",
+          tags: ["أمن سيبراني", "حماية", "بيانات"]
+        },
+        3: {
+          title: "أهمية الذكاء الاصطناعي في تحليل البيانات",
+          image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>تعتبر تقنيات الذكاء الاصطناعي من العوامل الأساسية التي تؤثر في تحليل البيانات. يساعد الذكاء الاصطناعي في تحويل البيانات إلى رؤى قابلة للتنفيذ، مما يحسن عملية اتخاذ القرارات ويزيد من كفاءة المؤسسات.</p>
+            
+            <h4>أهم تقنيات الذكاء الاصطناعي في تحليل البيانات:</h4>
+            
+            <ol>
+              <li><strong>التعلم الآلي:</strong> القدرة على تحليل البيانات الضخمة وتقديم تنبؤات دقيقة.</li>
+              <li><strong>معالجة اللغة الطبيعية:</strong> فهم وتحليل النصوص واللغات البشرية.</li>
+              <li><strong>الرؤية الحاسوبية:</strong> تحليل الصور والفيديوهات واستخراج المعلومات منها.</li>
+              <li><strong>الشبكات العصبية:</strong> محاكاة عمل الدماغ البشري في تحليل البيانات.</li>
+              <li><strong>التعلم العميق:</strong> تحليل البيانات المعقدة باستخدام طبقات متعددة من الخوارزميات.</li>
+            </ol>
+            
+            <h4>كيف يمكن تطوير حلول الذكاء الاصطناعي؟</h4>
+            
+            <p>يمكن للمؤسسات تطوير حلول الذكاء الاصطناعي من خلال:</p>
+            
+            <ul>
+              <li>جمع البيانات وتنظيمها بشكل صحيح</li>
+              <li>اختيار الخوارزميات المناسبة لنوع البيانات والهدف</li>
+              <li>تدريب النماذج على البيانات المتاحة</li>
+              <li>اختبار النماذج وتحسينها باستمرار</li>
+              <li>دمج الحلول في العمليات التشغيلية</li>
+            </ul>
+            
+            <p>في النهاية، تعتبر تقنيات الذكاء الاصطناعي من أهم أدوات تحليل البيانات في العصر الحديث، فهي الجسر الذي يربط بين البيانات الخام والقرارات المستنيرة، وتساعد في تحقيق النمو المستدام للمؤسسات.</p>
+          `,
+          date: "22 يوليو 2025",
+          author: "محمد علي",
+          tags: ["ذكاء اصطناعي", "تحليل بيانات", "تقنية"]
+        },
+        4: {
+          title: "أهمية إدارة البيانات في المؤسسات الحديثة",
+          image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>في عالم الأعمال التنافسي اليوم، أصبحت إدارة البيانات أداة أساسية لتحقيق النجاح المستدام. تساعد إدارة البيانات المؤسسات على تنظيم بياناتها واستخدامها بشكل فعال لتحقيق أهدافها.</p>
+            
+            <h4>فوائد إدارة البيانات في المؤسسات:</h4>
+            
+            <ul>
+              <li><strong>تحسين عملية اتخاذ القرارات:</strong> توفر البيانات المنظمة معلومات قيمة تساعد المديرين في اتخاذ قرارات مستنيرة.</li>
+              <li><strong>زيادة الكفاءة التشغيلية:</strong> تساعد إدارة البيانات في تحسين العمليات وتقليل التكاليف.</li>
+              <li><strong>تحسين تجربة العملاء:</strong> تتيح البيانات فهم احتياجات العملاء وتقديم خدمات أفضل.</li>
+              <li><strong>اكتشاف فرص النمو:</strong> تساعد البيانات في تحديد فرص النمو وتحسين المنتجات والخدمات.</li>
+              <li><strong>الامتثال التنظيمي:</strong> تضمن إدارة البيانات الامتثال للمتطلبات التنظيمية والتشريعية.</li>
+            </ul>
+            
+            <h4>عناصر إدارة البيانات الفعالة:</h4>
+            
+            <ol>
+              <li><strong>جمع البيانات:</strong> جمع البيانات من مصادر مختلفة.</li>
+              <li><strong>تنظيم البيانات:</strong> تنظيم البيانات وتخزينها بشكل آمن.</li>
+              <li><strong>تحليل البيانات:</strong> تحليل البيانات واستخراج الرؤى.</li>
+              <li><strong>استخدام البيانات:</strong> استخدام البيانات في اتخاذ القرارات وتحسين العمليات.</li>
+              <li><strong>حماية البيانات:</strong> حماية البيانات من الوصول غير المصرح به.</li>
+            </ol>
+            
+            <p>في الختام، تعد إدارة البيانات أداة قوية لتحسين أداء المؤسسة وزيادة قدرتها التنافسية في السوق. من خلال تطوير نظام إدارة بيانات فعال، يمكن للمؤسسات تحقيق أهدافها الاستراتيجية والنمو المستدام.</p>
+          `,
+          date: "10 يونيو 2025",
+          author: "فاطمة خالد",
+          tags: ["إدارة البيانات", "تحليل", "كفاءة"]
+        },
+        5: {
+          title: "تطوير البرمجيات: مفتاح النجاح التقني",
+          image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>يعد تطوير البرمجيات أحد الركائز الأساسية لنجاح أي مؤسسة في عالم الأعمال المعاصر. فهو العملية التي تحدد من خلالها المؤسسة احتياجاتها التقنية وتطور الحلول البرمجية المناسبة.</p>
+            
+            <h4>مراحل تطوير البرمجيات:</h4>
+            
+            <ul>
+              <li><strong>تحليل الاحتياجات:</strong> فهم احتياجات المؤسسة وتحديد المتطلبات.</li>
+              <li><strong>التصميم:</strong> تصميم الحل البرمجي وتخطيط هيكله.</li>
+              <li><strong>التطوير:</strong> كتابة الكود وبناء الحل البرمجي.</li>
+              <li><strong>الاختبار:</strong> اختبار الحل البرمجي وضمان جودته.</li>
+              <li><strong>النشر والصيانة:</strong> نشر الحل البرمجي وتوفير الدعم والصيانة.</li>
+            </ul>
+            
+            <h4>فوائد تطوير البرمجيات المخصصة:</h4>
+            
+            <ol>
+              <li><strong>تلبية الاحتياجات المحددة:</strong> تطور البرمجيات المخصصة خصيصًا لاحتياجات المؤسسة.</li>
+              <li><strong>تحسين الكفاءة:</strong> تساعد البرمجيات المخصصة في أتمتة العمليات وتحسين الكفاءة.</li>
+              <li><strong>زيادة المرونة:</strong> تتيح البرمجيات المخصصة المرونة في التعديل والتطوير.</li>
+              <li><strong>تحسين الأمان:</strong> يمكن تصميم البرمجيات المخصصة لتلبية متطلبات الأمان الخاصة بالمؤسسة.</li>
+              <li><strong>تعزيز التنافسية:</strong> تساعد البرمجيات المخصصة في تمييز المؤسسة عن المنافسين.</li>
+            </ol>
+            
+            <p>في النهاية، يعد تطوير البرمجيات عملية مستمرة تتطلب المراجعة والتحديث الدوري لضمان استمرار فعاليتها. المؤسسات التي تتبنى تطوير البرمجيات كجزء من استراتيجيتها التقنية تكون أكثر قدرة على تحقيق النجاح المستدام.</p>
+          `,
+          date: "25 مايو 2025",
+          author: "خالد عبدالله",
+          tags: ["تطوير برمجيات", "تقنية", "نجاح"]
+        },
+        6: {
+          title: "التدريب التقني: تحديات وفرص للمؤسسات",
+          image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>يشهد العالم تطوراً تقنياً متسارعاً يؤثر على جميع جوانب الحياة، بما في ذلك عالم الأعمال. أصبح التدريب التقني ضرورة حتمية للمؤسسات التي ترغب في البقاء competitive في السوق.</p>
+            
+            <h4>تحديات التدريب التقني:</h4>
+            
+            <ul>
+              <li><strong>سرعة التطور التقني:</strong> يصعب مواكبة التطورات التقنية السريعة.</li>
+              <li><strong>تكاليف التدريب:</strong> يتطلب التدريب التقني استثمارات كبيرة في الوقت والموارد.</li>
+              <li><strong>تنوع المهارات المطلوبة:</strong> تحتاج المؤسسات إلى تدريب الموظفين على مهارات تقنية متنوعة.</li>
+              <li><strong>مقاومة التغيير:</strong> قد يواجه التدريب التقني مقاومة من الموظفين.</li>
+              <li><strong>قياس فعالية التدريب:</strong> يصعب قياس تأثير التدريب على أداء المؤسسة.</li>
+            </ul>
+            
+            <h4>فرص التدريب التقني:</h4>
+            
+            <ol>
+              <li><strong>تحسين المهارات:</strong> يساعد التدريب التقني في تطوير مهارات الموظفين.</li>
+              <li><strong>زيادة الإنتاجية:</strong> يؤدي التدريب التقني إلى تحسين إنتاجية الموظفين.</li>
+              <li><strong>الابتكار:</strong> يفتح التدريب التقني المجال لتطوير حلول مبتكرة.</li>
+              <li><strong>تحسين الاحتفاظ بالموظفين:</strong> يزيد التدريب التقني من رضا الموظفين ويقلل من معدل دورانهم.</li>
+              <li><strong>زيادة القدرة التنافسية:</strong> يزيد التدريب التقني من قدرة المؤسسة على المنافسة.</li>
+            </ol>
+            
+            <p>لتحقيق نجاح التدريب التقني، تحتاج المؤسسات إلى تبني استراتيجية شاملة تشمل تحديد الاحتياجات التدريبية وتصميم برامج تدريبية فعالة وقياس النتائج. كما تحتاج إلى بناء ثقافة داعمة للتعلم والتطوير.</p>
+            
+            <p>في الختام، يعد التدريب التقني رحلة مستمرة تتطلب التكيف المستمر مع التطورات التقنية. المؤسسات التي تتبنى التدريب التقني بشكل استباقي ستكون في وضع أفضل للاستفادة من الفرص التي يقدمها العصر الرقمي.</p>
+          `,
+          date: "12 أبريل 2025",
+          author: "نورة سعيد",
+          tags: ["تدريب تقني", "تطوير", "مهارات"]
+        }
+      };
+
+      // Open modal for services
+      function setupServiceLinks() {
+        document.querySelectorAll('.service-link, .page-service-link').forEach(link => {
+          link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const serviceId = this.getAttribute('data-service');
+            openServiceModal(serviceId);
+          });
+        });
+      }
+
+      function openServiceModal(serviceId) {
+        const service = servicesData[serviceId];
+        const modal = document.getElementById('serviceModal');
+        const modalTitle = document.getElementById('modalServiceTitle');
+        const modalBody = document.getElementById('modalServiceBody');
+        
+        if (service && modal && modalTitle && modalBody) {
+          modalTitle.textContent = service.title;
+          
+          modalBody.innerHTML = `
+            <div class="modal-service-visual">
+              <i class="${service.icon} modal-service-visual-icon"></i>
+            </div>
+            <p class="modal-description">${service.description}</p>
+            
+            <div class="modal-features">
+              <h4>ما الذي نقدمه لك؟</h4>
+              ${service.features.map(feature => `
+                <div class="modal-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>${feature}</span>
+                </div>
+              `).join('')}
+            </div>
+            
+            <div class="modal-why">
+              <h4>لماذا تحتاج هذه الخدمة؟</h4>
+              <p>${service.why}</p>
+            </div>
+            
+            <div style="margin-top: 30px; text-align: center;">
+              <a href="#" class="btn btn-primary btn-request-service-from-modal" data-service="${service.title}">طلب هذه الخدمة</a>
+            </div>
+          `;
+          
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+          
+          // Add event listener to the new button
+          const requestBtn = document.querySelector('.btn-request-service-from-modal');
+          if (requestBtn) {
+            requestBtn.addEventListener('click', function(e) {
+              e.preventDefault();
+              const serviceName = this.getAttribute('data-service');
+              modal.classList.remove('active');
+              document.body.style.overflow = 'auto';
+              openRequestServiceModal(null, serviceName);
+            });
+          }
+        }
+      }
+
+      // Setup service links
+      setupServiceLinks();
+
+      // Open modal for blogs
+      function setupBlogLinks() {
+        document.querySelectorAll('.blog-link, .page-blog-link').forEach(link => {
+          link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const blogId = this.getAttribute('data-blog');
+            openBlogModal(blogId);
+          });
+        });
+      }
+
+      function openBlogModal(blogId) {
+        const blog = blogsData[blogId];
+        const blogModal = document.getElementById('blogModal');
+        const blogModalTitle = document.getElementById('modalBlogTitle');
+        const blogModalBody = document.getElementById('modalBlogBody');
+        
+        if (blog && blogModal && blogModalTitle && blogModalBody) {
+          blogModalTitle.textContent = blog.title;
+          
+          blogModalBody.innerHTML = `
+            <div class="blog-modal-image">
+              <img src="${blog.image}" alt="${blog.title}">
+            </div>
+            
+            <div class="blog-meta">
+              <span><i class="fas fa-calendar"></i> ${blog.date}</span>
+              <span><i class="fas fa-user"></i> ${blog.author}</span>
+            </div>
+            
+            <div class="blog-modal-content-text">
+              ${blog.content}
+            </div>
+            
+            <div class="blog-tags">
+              ${blog.tags.map(tag => `
+                <span class="blog-tag">#${tag}</span>
+              `).join('')}
+            </div>
+            
+            <div class="blog-author">
+              <div class="author-avatar">
+                <i class="fas fa-user"></i>
+              </div>
+              <div>
+                <h4>${blog.author}</h4>
+                <p>خبير تقني معتمد في شركة قمم السحاب للحلول التقنية</p>
+              </div>
+            </div>
+          `;
+          
+          blogModal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      // Setup blog links
+      setupBlogLinks();
+      
+      // Open request service modal
+      function openRequestServiceModal(packageName = null, serviceName = null) {
+        const modal = document.getElementById('requestServiceModal');
+        const packageInput = document.getElementById('request-package');
+        const serviceTypeSelect = document.getElementById('request-service-type');
+        
+        if (modal) {
+          if (packageName && packageInput) {
+            packageInput.value = packageName;
+            if (serviceTypeSelect) {
+              serviceTypeSelect.value = 'package';
+            }
+          } else if (serviceName && packageInput) {
+            packageInput.value = serviceName;
+          }
+          
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+      
+      // Close modals
+      const closeModalBtn = document.getElementById('closeModal');
+      const closeBlogModalBtn = document.getElementById('closeBlogModal');
+      const closeRequestModalBtn = document.getElementById('closeRequestModal');
+      const modal = document.getElementById('serviceModal');
+      const blogModal = document.getElementById('blogModal');
+      const requestModal = document.getElementById('requestServiceModal');
+      
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', function() {
+          if (modal) modal.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        });
+      }
+      
+      if (closeBlogModalBtn) {
+        closeBlogModalBtn.addEventListener('click', function() {
+          if (blogModal) blogModal.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        });
+      }
+      
+      if (closeRequestModalBtn) {
+        closeRequestModalBtn.addEventListener('click', function() {
+          if (requestModal) requestModal.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        });
+      }
+      
+      // Close modal when clicking outside
+      if (modal) {
+        modal.addEventListener('click', function(e) {
+          if (e.target === modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+          }
+        });
+      }
+      
+      if (blogModal) {
+        blogModal.addEventListener('click', function(e) {
+          if (e.target === blogModal) {
+            blogModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+          }
+        });
+      }
+      
+      if (requestModal) {
+        requestModal.addEventListener('click', function(e) {
+          if (e.target === requestModal) {
+            requestModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+          }
+        });
+      }
+      
+      // Form submissions
+      const contactForm = document.getElementById('contactForm');
+      const contactFormPage = document.getElementById('contactFormPage');
+      const requestServiceForm = document.getElementById('requestServiceForm');
+      
+      if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          alert('تم إرسال رسالتك بنجاح، سنتواصل معك قريباً!');
+          this.reset();
+        });
+      }
+      
+      if (contactFormPage) {
+        contactFormPage.addEventListener('submit', function(e) {
+          e.preventDefault();
+          alert('تم إرسال رسالتك بنجاح، سنتواصل معك قريباً!');
+          this.reset();
+        });
+      }
+      
+      if (requestServiceForm) {
+        requestServiceForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          alert('تم إرسال طلب الخدمة بنجاح، سيتواصل معك أحد مستشارينا قريباً!');
+          this.reset();
+          if (requestModal) {
+            requestModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+          }
+        });
+      }
+      
+      // Back to top button functionality
+      const backToTopBtn = document.getElementById('backToTop');
+      
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('active');
+        } else {
+          backToTopBtn.classList.remove('active');
+        }
+      });
+      
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+          });
+        });
+      }
+      
+      // Navigation functionality for separate pages
+      const navLinks = document.querySelectorAll('.nav-link, .footer-link, .page-back-link');
+      const pageContainers = document.querySelectorAll('.page-container');
+      const homeLink = document.getElementById('home-link');
+      
+      function showPage(pageId) {
+        // Hide all pages
+        pageContainers.forEach(page => {
+          page.classList.remove('active');
+        });
+        
+        // Show the selected page
+        const targetPage = document.getElementById(`${pageId}-page`);
+        if (targetPage) {
+          targetPage.classList.add('active');
+        }
+        
+        // Update active nav link
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('data-page') === pageId) {
+            link.classList.add('active');
+          }
+        });
+        
+        // Scroll to top
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+        
+        // Close mobile menu if open
+        navMenu.classList.remove('active');
+        document.body.style.overflow = 'auto';
+        
+        // Reinitialize page-specific functionality
+        if (pageId === 'services') {
+          setupServiceLinks();
+        } else if (pageId === 'blog') {
+          setupBlogLinks();
+        } else if (pageId === 'clients') {
+          initClientsSlider();
+        }
+      }
+      
+      // Add click event to all navigation links
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const pageId = this.getAttribute('data-page');
+          if (pageId) {
+            showPage(pageId);
+          }
+        });
+      });
+      
+      // Home link functionality
+      if (homeLink) {
+        homeLink.addEventListener('click', function(e) {
+          e.preventDefault();
+          showPage('home');
+        });
+      }
+      
+      // Initialize clients slider
+      const initClientsSlider = () => {
+        const clientsSwiper = new Swiper('.clients-slider .swiper', {
+          slidesPerView: 1,
+          spaceBetween: 20,
+          loop: true,
+          autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+          },
+          pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+          },
+          navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+          },
+          breakpoints: {
+            640: {
+              slidesPerView: 2,
+            },
+            992: {
+              slidesPerView: 3,
+            },
+            1200: {
+              slidesPerView: 4,
+            },
+          },
+        });
+      };
+      
+      // Initialize clients slider
+      if (document.querySelector('.clients-slider .swiper')) {
+        initClientsSlider();
+      }
+    });
+  </script>
+</body>
+</html>
